@@ -595,5 +595,41 @@
         ]
       }
     ]
+  },
+  {
+    "vendor": "Subwerk Audio",
+    "type": "json",
+    "urls": [
+      "https://subwerk-audio.com/files/channel-strip-version.json"
+    ],
+    "path": "version",
+    "download": "https://subwerk-audio.com",
+    "products": [
+      {
+        "name": "SW Channel Strip",
+        "path": "version",
+        "aliases": [
+          "Channel Strip"
+        ]
+      }
+    ]
+  },
+  {
+    "vendor": "Subwerk Audio",
+    "type": "json",
+    "urls": [
+      "https://subwerk-audio.com/files/channel-strip-free-version.json"
+    ],
+    "path": "version",
+    "download": "https://subwerk-audio.com",
+    "products": [
+      {
+        "name": "SW Channel Strip Free",
+        "path": "version",
+        "aliases": [
+          "Channel Strip Free"
+        ]
+      }
+    ]
   }
 ]
