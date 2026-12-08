@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "generated": "2026-11-26T12:41:32.564Z",
+  "generated": "2026-12-08T14:31:59.097Z",
   "plugins": [
     {
       "vendor": "Arturia",
@@ -282,9 +282,9 @@
     {
       "vendor": "oeksound",
       "name": "soothe3",
-      "latest": "1.0.6",
+      "latest": "1.1.0",
       "url": "https://oeksound.com/plugins/soothe3/",
-      "released": "2026-11-11",
+      "released": "2026-12-08",
       "source": "html",
       "image": "https://oeksound.com/_astro/og-image-soothe3.DfkQ5UO5.jpg",
       "page": "https://oeksound.com/plugins/soothe3/"
@@ -368,6 +368,40 @@
       "latest": "1.2.0",
       "url": "https://subwerk-audio.com",
       "released": "2026-11-26",
+      "source": "json"
+    },
+    {
+      "vendor": "Subwerk Audio",
+      "name": "SW Phase Align",
+      "aliases": [
+        "Phase Align"
+      ],
+      "latest": "1.0.3",
+      "url": "https://subwerk-audio.com",
+      "released": "2026-12-08",
+      "source": "json"
+    },
+    {
+      "vendor": "Subwerk Audio",
+      "name": "SW SpecGeek",
+      "aliases": [
+        "SpecGeek",
+        "Subwerk SpecGeek"
+      ],
+      "latest": "1.11",
+      "url": "https://subwerk-audio.com",
+      "released": "2026-12-08",
+      "source": "json"
+    },
+    {
+      "vendor": "Subwerk Audio",
+      "name": "SW SpecGeek Free",
+      "aliases": [
+        "SpecGeek Free"
+      ],
+      "latest": "1.11",
+      "url": "https://subwerk-audio.com",
+      "released": "2026-12-08",
       "source": "json"
     },
     {
