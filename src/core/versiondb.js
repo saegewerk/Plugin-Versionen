@@ -94,7 +94,7 @@ async function crawl(sources, { previous = null, fetchImpl, now = new Date(), re
   for (const src of sources) {
     let got;
     try { got = await readSource(src, fetchImpl, { retryDelay }); } catch (e) {
-      log.push({ vendor: src.vendor, url: src.url, status: 'fehler', error: e.message });
+      log.push({ vendor: src.vendor, name: src.name || (src.products || []).map((p) => p.name).join(', '), url: src.url, status: 'fehler', error: e.message });
       continue;
     }
     for (const g of got) {

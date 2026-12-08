@@ -317,5 +317,283 @@
         ]
       }
     ]
+  },
+  {
+    "vendor": "Subwerk Audio",
+    "type": "json",
+    "urls": [
+      "https://subwerk-audio.com/files/specgeek/specgeek-version.json",
+      "https://subwerk-audio.com/files/specgeek-version.json"
+    ],
+    "path": "version",
+    "download": "https://subwerk-audio.com",
+    "products": [
+      {
+        "name": "SW SpecGeek",
+        "path": "version",
+        "aliases": [
+          "SpecGeek",
+          "Subwerk SpecGeek"
+        ]
+      }
+    ]
+  },
+  {
+    "vendor": "Subwerk Audio",
+    "type": "json",
+    "urls": [
+      "https://subwerk-audio.com/files/specgeek/specgeek-free-version.json",
+      "https://subwerk-audio.com/files/specgeek-free-version.json"
+    ],
+    "path": "version",
+    "download": "https://subwerk-audio.com",
+    "products": [
+      {
+        "name": "SW SpecGeek Free",
+        "path": "version",
+        "aliases": [
+          "SpecGeek Free"
+        ]
+      }
+    ]
+  },
+  {
+    "vendor": "Subwerk Audio",
+    "type": "json",
+    "urls": [
+      "https://subwerk-audio.com/files/shootout-version.json"
+    ],
+    "path": "version",
+    "download": "https://subwerk-audio.com",
+    "products": [
+      {
+        "name": "SW Shootout",
+        "path": "version",
+        "aliases": [
+          "Shootout"
+        ]
+      }
+    ]
+  },
+  {
+    "vendor": "Subwerk Audio",
+    "type": "json",
+    "urls": [
+      "https://subwerk-audio.com/files/stereo-debunker-version.json"
+    ],
+    "path": "version",
+    "download": "https://subwerk-audio.com",
+    "products": [
+      {
+        "name": "SW Stereo Debunker",
+        "path": "version",
+        "aliases": [
+          "Stereo Debunker"
+        ]
+      }
+    ]
+  },
+  {
+    "vendor": "Subwerk Audio",
+    "type": "json",
+    "urls": [
+      "https://subwerk-audio.com/files/gainstage-mate-version.json"
+    ],
+    "path": "version",
+    "download": "https://subwerk-audio.com",
+    "products": [
+      {
+        "name": "SW Gainstage Mate",
+        "path": "version",
+        "aliases": [
+          "Gainstage Mate"
+        ]
+      }
+    ]
+  },
+  {
+    "vendor": "Subwerk Audio",
+    "type": "json",
+    "urls": [
+      "https://subwerk-audio.com/files/drumreaper-version.json"
+    ],
+    "path": "version",
+    "download": "https://subwerk-audio.com",
+    "products": [
+      {
+        "name": "SW DrumReaper",
+        "path": "version",
+        "aliases": [
+          "DrumReaper"
+        ]
+      }
+    ]
+  },
+  {
+    "vendor": "Subwerk Audio",
+    "type": "json",
+    "urls": [
+      "https://subwerk-audio.com/files/LUFS-matchmaker/lufs-matchmaker-version.json",
+      "https://subwerk-audio.com/files/lufs-matchmaker-version.json"
+    ],
+    "path": "version",
+    "download": "https://subwerk-audio.com",
+    "products": [
+      {
+        "name": "SW LUFS Matchmaker",
+        "path": "version",
+        "aliases": [
+          "LUFS Matchmaker"
+        ]
+      }
+    ]
+  },
+  {
+    "vendor": "Subwerk Audio",
+    "type": "json",
+    "urls": [
+      "https://subwerk-audio.com/files/lufs-widget-version.json"
+    ],
+    "path": "version",
+    "download": "https://subwerk-audio.com",
+    "products": [
+      {
+        "name": "SW LUFS Widget",
+        "path": "version",
+        "aliases": [
+          "LUFS Widget"
+        ]
+      }
+    ]
+  },
+  {
+    "vendor": "Subwerk Audio",
+    "type": "json",
+    "urls": [
+      "https://subwerk-audio.com/files/mix-compare-version.json"
+    ],
+    "path": "version",
+    "download": "https://subwerk-audio.com",
+    "products": [
+      {
+        "name": "SW Mix Compare",
+        "path": "version",
+        "aliases": [
+          "Mix Compare"
+        ]
+      }
+    ]
+  },
+  {
+    "vendor": "Subwerk Audio",
+    "type": "json",
+    "urls": [
+      "https://subwerk-audio.com/files/sample-delay-version.json"
+    ],
+    "path": "version",
+    "download": "https://subwerk-audio.com",
+    "products": [
+      {
+        "name": "SW Sample Delay",
+        "path": "version",
+        "aliases": [
+          "Sample Delay"
+        ]
+      }
+    ]
+  },
+  {
+    "vendor": "Subwerk Audio",
+    "type": "json",
+    "urls": [
+      "https://subwerk-audio.com/files/phase%20align/phase-align-version.json",
+      "https://subwerk-audio.com/files/phase-align-version.json"
+    ],
+    "path": "version",
+    "download": "https://subwerk-audio.com",
+    "products": [
+      {
+        "name": "SW Phase Align",
+        "path": "version",
+        "aliases": [
+          "Phase Align"
+        ]
+      }
+    ]
+  },
+  {
+    "vendor": "Subwerk Audio",
+    "type": "json",
+    "urls": [
+      "https://subwerk-audio.com/files/mid-side-matrix-version.json"
+    ],
+    "path": "version",
+    "download": "https://subwerk-audio.com",
+    "products": [
+      {
+        "name": "SW Mid-Side-Matrix",
+        "path": "version",
+        "aliases": [
+          "SW Mid-Side Matrix",
+          "Mid-Side Matrix"
+        ]
+      }
+    ]
+  },
+  {
+    "vendor": "Subwerk Audio",
+    "type": "json",
+    "urls": [
+      "https://subwerk-audio.com/files/earbreak-version.json"
+    ],
+    "path": "version",
+    "download": "https://subwerk-audio.com",
+    "products": [
+      {
+        "name": "Subwerk Earbreak",
+        "path": "version",
+        "aliases": [
+          "Earbreak",
+          "SW Earbreak Link"
+        ]
+      }
+    ]
+  },
+  {
+    "vendor": "Subwerk Audio",
+    "type": "json",
+    "urls": [
+      "https://subwerk-audio.com/files/plugin-exposer-version.json"
+    ],
+    "path": "version",
+    "download": "https://subwerk-audio.com",
+    "products": [
+      {
+        "name": "Subwerk Plugin Exposer",
+        "path": "version",
+        "aliases": [
+          "Plugin Exposer",
+          "SW Plugin Exposer"
+        ]
+      }
+    ]
+  },
+  {
+    "vendor": "Subwerk Audio",
+    "type": "json",
+    "urls": [
+      "https://subwerk-audio.com/files/audio-preview-version.json"
+    ],
+    "path": "version",
+    "download": "https://subwerk-audio.com",
+    "products": [
+      {
+        "name": "Subwerk Audio Preview",
+        "path": "version",
+        "aliases": [
+          "Audio Preview"
+        ]
+      }
+    ]
   }
 ]
