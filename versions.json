@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "generated": "2026-12-08T14:31:59.097Z",
+  "generated": "2026-12-09T15:07:26.803Z",
   "plugins": [
     {
       "vendor": "Arturia",
@@ -372,6 +372,85 @@
     },
     {
       "vendor": "Subwerk Audio",
+      "name": "Subwerk Audio Preview",
+      "aliases": [
+        "Audio Preview"
+      ],
+      "latest": "1.1.0",
+      "url": "https://subwerk-audio.com",
+      "released": "2026-12-09",
+      "source": "json"
+    },
+    {
+      "vendor": "Subwerk Audio",
+      "name": "Subwerk Earbreak",
+      "aliases": [
+        "Earbreak",
+        "SW Earbreak Link"
+      ],
+      "latest": "1.5.1",
+      "url": "https://subwerk-audio.com",
+      "released": "2026-12-09",
+      "source": "json"
+    },
+    {
+      "vendor": "Subwerk Audio",
+      "name": "Subwerk Plugin Exposer",
+      "aliases": [
+        "Plugin Exposer",
+        "SW Plugin Exposer"
+      ],
+      "latest": "1.0.3",
+      "url": "https://subwerk-audio.com",
+      "released": "2026-12-09",
+      "source": "json"
+    },
+    {
+      "vendor": "Subwerk Audio",
+      "name": "SW DAW Timer",
+      "aliases": [
+        "DAW Timer"
+      ],
+      "latest": "1.3.0",
+      "url": "https://subwerk-audio.com",
+      "released": "2026-12-09",
+      "source": "json"
+    },
+    {
+      "vendor": "Subwerk Audio",
+      "name": "SW DAW Timer Free",
+      "aliases": [
+        "DAW Timer Free"
+      ],
+      "latest": "1.3.0",
+      "url": "https://subwerk-audio.com",
+      "released": "2026-12-09",
+      "source": "json"
+    },
+    {
+      "vendor": "Subwerk Audio",
+      "name": "SW LUFS Widget",
+      "aliases": [
+        "LUFS Widget"
+      ],
+      "latest": "1.1.1",
+      "url": "https://subwerk-audio.com",
+      "released": "2026-12-09",
+      "source": "json"
+    },
+    {
+      "vendor": "Subwerk Audio",
+      "name": "SW Mix Compare",
+      "aliases": [
+        "Mix Compare"
+      ],
+      "latest": "1.1.3",
+      "url": "https://subwerk-audio.com",
+      "released": "2026-12-09",
+      "source": "json"
+    },
+    {
+      "vendor": "Subwerk Audio",
       "name": "SW Phase Align",
       "aliases": [
         "Phase Align"
@@ -379,6 +458,28 @@
       "latest": "1.0.3",
       "url": "https://subwerk-audio.com",
       "released": "2026-12-08",
+      "source": "json"
+    },
+    {
+      "vendor": "Subwerk Audio",
+      "name": "SW Sample Delay",
+      "aliases": [
+        "Sample Delay"
+      ],
+      "latest": "1.1.0",
+      "url": "https://subwerk-audio.com",
+      "released": "2026-12-09",
+      "source": "json"
+    },
+    {
+      "vendor": "Subwerk Audio",
+      "name": "SW Shootout",
+      "aliases": [
+        "Shootout"
+      ],
+      "latest": "1.2.1",
+      "url": "https://subwerk-audio.com",
+      "released": "2026-12-09",
       "source": "json"
     },
     {
@@ -402,6 +503,17 @@
       "latest": "1.11",
       "url": "https://subwerk-audio.com",
       "released": "2026-12-08",
+      "source": "json"
+    },
+    {
+      "vendor": "Subwerk Audio",
+      "name": "SW Stereo Debunker",
+      "aliases": [
+        "Stereo Debunker"
+      ],
+      "latest": "1.5.1",
+      "url": "https://subwerk-audio.com",
+      "released": "2026-12-09",
       "source": "json"
     },
     {
