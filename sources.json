@@ -268,7 +268,7 @@
     "vendor": "Subwerk Audio",
     "type": "json",
     "path": "version",
-    "download": "https://subwerk-audio.com",
+    "download": "https://subwerk-audio.com/downloads/",
     "products": [
       {
         "name": "Plugwerk",
@@ -288,7 +288,7 @@
       "https://subwerk-audio.com/files/daw-timer-version.json"
     ],
     "path": "version",
-    "download": "https://subwerk-audio.com",
+    "download": "https://subwerk-audio.com/downloads/",
     "products": [
       {
         "name": "SW DAW Timer",
@@ -307,7 +307,7 @@
       "https://subwerk-audio.com/files/daw-timer-free-version.json"
     ],
     "path": "version",
-    "download": "https://subwerk-audio.com",
+    "download": "https://subwerk-audio.com/downloads/",
     "products": [
       {
         "name": "SW DAW Timer Free",
@@ -326,7 +326,7 @@
       "https://subwerk-audio.com/files/specgeek-version.json"
     ],
     "path": "version",
-    "download": "https://subwerk-audio.com",
+    "download": "https://subwerk-audio.com/downloads/",
     "products": [
       {
         "name": "SW SpecGeek",
@@ -346,7 +346,7 @@
       "https://subwerk-audio.com/files/specgeek-free-version.json"
     ],
     "path": "version",
-    "download": "https://subwerk-audio.com",
+    "download": "https://subwerk-audio.com/downloads/",
     "products": [
       {
         "name": "SW SpecGeek Free",
@@ -365,7 +365,7 @@
       "https://subwerk-audio.com/files/shootout-version.json"
     ],
     "path": "version",
-    "download": "https://subwerk-audio.com",
+    "download": "https://subwerk-audio.com/downloads/",
     "products": [
       {
         "name": "SW Shootout",
@@ -384,7 +384,7 @@
       "https://subwerk-audio.com/files/stereo-debunker-version.json"
     ],
     "path": "version",
-    "download": "https://subwerk-audio.com",
+    "download": "https://subwerk-audio.com/downloads/",
     "products": [
       {
         "name": "SW Stereo Debunker",
@@ -402,7 +402,7 @@
       "https://subwerk-audio.com/files/gainstage-mate-version.json"
     ],
     "path": "version",
-    "download": "https://subwerk-audio.com",
+    "download": "https://subwerk-audio.com/downloads/",
     "products": [
       {
         "name": "SW Gainstage Mate",
@@ -420,7 +420,7 @@
       "https://subwerk-audio.com/files/drumreaper-version.json"
     ],
     "path": "version",
-    "download": "https://subwerk-audio.com",
+    "download": "https://subwerk-audio.com/downloads/",
     "products": [
       {
         "name": "SW DrumReaper",
@@ -439,7 +439,7 @@
       "https://subwerk-audio.com/files/lufs-matchmaker-version.json"
     ],
     "path": "version",
-    "download": "https://subwerk-audio.com",
+    "download": "https://subwerk-audio.com/downloads/",
     "products": [
       {
         "name": "SW LUFS Matchmaker",
@@ -458,7 +458,7 @@
       "https://subwerk-audio.com/files/lufs-widget-version.json"
     ],
     "path": "version",
-    "download": "https://subwerk-audio.com",
+    "download": "https://subwerk-audio.com/downloads/",
     "products": [
       {
         "name": "SW LUFS Widget",
@@ -477,7 +477,7 @@
       "https://subwerk-audio.com/files/mix-compare-version.json"
     ],
     "path": "version",
-    "download": "https://subwerk-audio.com",
+    "download": "https://subwerk-audio.com/downloads/",
     "products": [
       {
         "name": "SW Mix Compare",
@@ -496,7 +496,7 @@
       "https://subwerk-audio.com/files/sample-delay-version.json"
     ],
     "path": "version",
-    "download": "https://subwerk-audio.com",
+    "download": "https://subwerk-audio.com/downloads/",
     "products": [
       {
         "name": "SW Sample Delay",
@@ -515,7 +515,7 @@
       "https://subwerk-audio.com/files/phase-align-version.json"
     ],
     "path": "version",
-    "download": "https://subwerk-audio.com",
+    "download": "https://subwerk-audio.com/downloads/",
     "products": [
       {
         "name": "SW Phase Align",
@@ -533,7 +533,7 @@
       "https://subwerk-audio.com/files/mid-side-matrix-version.json"
     ],
     "path": "version",
-    "download": "https://subwerk-audio.com",
+    "download": "https://subwerk-audio.com/downloads/",
     "products": [
       {
         "name": "SW Mid-Side-Matrix",
@@ -553,7 +553,7 @@
       "https://subwerk-audio.com/files/earbreak-version.json"
     ],
     "path": "version",
-    "download": "https://subwerk-audio.com",
+    "download": "https://subwerk-audio.com/downloads/",
     "products": [
       {
         "name": "Subwerk Earbreak",
@@ -573,7 +573,7 @@
       "https://subwerk-audio.com/files/plugin-exposer-version.json"
     ],
     "path": "version",
-    "download": "https://subwerk-audio.com",
+    "download": "https://subwerk-audio.com/downloads/",
     "products": [
       {
         "name": "Subwerk Plugin Exposer",
@@ -593,7 +593,7 @@
       "https://subwerk-audio.com/files/audio-preview-version.json"
     ],
     "path": "version",
-    "download": "https://subwerk-audio.com",
+    "download": "https://subwerk-audio.com/downloads/",
     "products": [
       {
         "name": "Subwerk Audio Preview",
@@ -611,7 +611,7 @@
       "https://subwerk-audio.com/files/channel-strip-version.json"
     ],
     "path": "version",
-    "download": "https://subwerk-audio.com",
+    "download": "https://subwerk-audio.com/downloads/",
     "products": [
       {
         "name": "SW Channel Strip",
@@ -629,7 +629,7 @@
       "https://subwerk-audio.com/files/channel-strip-free-version.json"
     ],
     "path": "version",
-    "download": "https://subwerk-audio.com",
+    "download": "https://subwerk-audio.com/downloads/",
     "products": [
       {
         "name": "SW Channel Strip Free",

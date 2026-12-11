@@ -366,7 +366,7 @@
       "vendor": "Subwerk Audio",
       "name": "Plugwerk",
       "latest": "1.2.0",
-      "url": "https://subwerk-audio.com",
+      "url": "https://subwerk-audio.com/downloads/",
       "released": "2026-11-26",
       "source": "json"
     },
@@ -377,7 +377,7 @@
         "Audio Preview"
       ],
       "latest": "1.1.0",
-      "url": "https://subwerk-audio.com",
+      "url": "https://subwerk-audio.com/downloads/",
       "released": "2026-12-09",
       "source": "json"
     },
@@ -389,7 +389,7 @@
         "SW Earbreak Link"
       ],
       "latest": "1.5.1",
-      "url": "https://subwerk-audio.com",
+      "url": "https://subwerk-audio.com/downloads/",
       "released": "2026-12-09",
       "source": "json"
     },
@@ -401,7 +401,7 @@
         "SW Plugin Exposer"
       ],
       "latest": "1.0.3",
-      "url": "https://subwerk-audio.com",
+      "url": "https://subwerk-audio.com/downloads/",
       "released": "2026-12-09",
       "source": "json"
     },
@@ -412,7 +412,7 @@
         "DAW Timer"
       ],
       "latest": "1.3.0",
-      "url": "https://subwerk-audio.com",
+      "url": "https://subwerk-audio.com/downloads/",
       "released": "2026-12-09",
       "source": "json"
     },
@@ -423,7 +423,7 @@
         "DAW Timer Free"
       ],
       "latest": "1.3.0",
-      "url": "https://subwerk-audio.com",
+      "url": "https://subwerk-audio.com/downloads/",
       "released": "2026-12-09",
       "source": "json"
     },
@@ -434,7 +434,7 @@
         "DrumReaper"
       ],
       "latest": "1.0.2",
-      "url": "https://subwerk-audio.com",
+      "url": "https://subwerk-audio.com/downloads/",
       "released": "2026-12-10",
       "source": "json"
     },
@@ -445,7 +445,7 @@
         "Gainstage Mate"
       ],
       "latest": "1.0.4",
-      "url": "https://subwerk-audio.com",
+      "url": "https://subwerk-audio.com/downloads/",
       "released": "2026-12-10",
       "source": "json"
     },
@@ -456,7 +456,7 @@
         "LUFS Matchmaker"
       ],
       "latest": "1.0.6",
-      "url": "https://subwerk-audio.com",
+      "url": "https://subwerk-audio.com/downloads/",
       "released": "2026-12-10",
       "source": "json"
     },
@@ -467,7 +467,7 @@
         "LUFS Widget"
       ],
       "latest": "1.1.1",
-      "url": "https://subwerk-audio.com",
+      "url": "https://subwerk-audio.com/downloads/",
       "released": "2026-12-09",
       "source": "json"
     },
@@ -479,7 +479,7 @@
         "Mid-Side Matrix"
       ],
       "latest": "0.5.0",
-      "url": "https://subwerk-audio.com",
+      "url": "https://subwerk-audio.com/downloads/",
       "released": "2026-12-10",
       "source": "json"
     },
@@ -490,7 +490,7 @@
         "Mix Compare"
       ],
       "latest": "1.1.5",
-      "url": "https://subwerk-audio.com",
+      "url": "https://subwerk-audio.com/downloads/",
       "released": "2026-12-10",
       "source": "json"
     },
@@ -501,7 +501,7 @@
         "Phase Align"
       ],
       "latest": "1.0.3",
-      "url": "https://subwerk-audio.com",
+      "url": "https://subwerk-audio.com/downloads/",
       "released": "2026-12-08",
       "source": "json"
     },
@@ -512,7 +512,7 @@
         "Sample Delay"
       ],
       "latest": "1.1.0",
-      "url": "https://subwerk-audio.com",
+      "url": "https://subwerk-audio.com/downloads/",
       "released": "2026-12-09",
       "source": "json"
     },
@@ -523,7 +523,7 @@
         "Shootout"
       ],
       "latest": "1.2.1",
-      "url": "https://subwerk-audio.com",
+      "url": "https://subwerk-audio.com/downloads/",
       "released": "2026-12-09",
       "source": "json"
     },
@@ -535,7 +535,7 @@
         "Subwerk SpecGeek"
       ],
       "latest": "1.11",
-      "url": "https://subwerk-audio.com",
+      "url": "https://subwerk-audio.com/downloads/",
       "released": "2026-12-08",
       "source": "json"
     },
@@ -546,7 +546,7 @@
         "SpecGeek Free"
       ],
       "latest": "1.11",
-      "url": "https://subwerk-audio.com",
+      "url": "https://subwerk-audio.com/downloads/",
       "released": "2026-12-08",
       "source": "json"
     },
@@ -557,7 +557,7 @@
         "Stereo Debunker"
       ],
       "latest": "1.5.1",
-      "url": "https://subwerk-audio.com",
+      "url": "https://subwerk-audio.com/downloads/",
       "released": "2026-12-09",
       "source": "json"
     },
