@@ -9,7 +9,8 @@ const HEADERS = { 'User-Agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7)
     try {
       const html = await fetchText(url, undefined, HEADERS);
       const hits = [...html.matchAll(/.{0,80}version.{0,120}/gis)].slice(0, 6).map((m) => m[0].replace(/\s+/g, ' '));
-      console.log(`\n== ${url}  OK ${html.length} Zeichen`);
+      const title = ((html.match(/<title[^>]*>([\s\S]*?)<\/title>/i) || [])[1] || '').replace(/\s+/g, ' ').trim().slice(0, 120);
+      console.log(`\n== ${url}  OK ${html.length} Zeichen  Titel: ${title}`);
       for (const h of hits) console.log('   ' + h);
     } catch (e) { console.log(`\n== ${url}  ${e.message}`); }
   }
