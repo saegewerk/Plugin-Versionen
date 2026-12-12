@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "updated": "2026-10-16",
+  "updated": "2026-12-12",
   "vendors": {
     "Antares": {
       "download": "https://www.antarestech.com/software-download",
@@ -82,6 +82,16 @@
       },
       "confidence": "high"
     },
+    "iZotope": {
+      "download": "https://www.izotope.com/pages/product-downloads",
+      "manager": "iZotope Product Portal",
+      "products": {
+        "Neutron 5": "https://www.izotope.com/products/neutron",
+        "Ozone 12 Advanced": "https://www.izotope.com/products/ozone-advanced",
+        "RX 12 Advanced": "https://www.izotope.com/products/rx-advanced"
+      },
+      "confidence": "high"
+    },
     "Kilohearts": {
       "download": "https://kilohearts.com/download",
       "manager": "Kilohearts Installer",
@@ -112,6 +122,14 @@
       "products": {
         "Kontakt 8": "https://www.native-instruments.com/products/kontakt",
         "Massive X": "https://www.native-instruments.com/products/massive-x"
+      },
+      "confidence": "high"
+    },
+    "oeksound": {
+      "download": "https://oeksound.com/downloads/",
+      "products": {
+        "soothe3": "https://oeksound.com/plugins/soothe3/",
+        "soothe2": "https://versioncheck.oeksound.com/plugins/soothe2/"
       },
       "confidence": "high"
     },
@@ -176,6 +194,10 @@
       "manager": "Steinberg Download Assistant",
       "confidence": "high"
     },
+    "Subwerk Audio": {
+      "download": "https://subwerk-audio.com/downloads/",
+      "confidence": "high"
+    },
     "Surge Synth Team": {
       "download": "https://surge-synthesizer.github.io/downloads/",
       "products": {
@@ -206,6 +228,20 @@
       "manager": "Toontrack Product Manager",
       "products": {
         "EZdrummer 3": "https://www.toontrack.com/product/ezdrummer-3/"
+      },
+      "confidence": "high"
+    },
+    "u-he": {
+      "download": "https://u-he.com/support/#downloads",
+      "products": {
+        "ACE": "https://u-he.com/products/ace/",
+        "Bazille": "https://u-he.com/products/bazille/",
+        "Diva": "https://u-he.com/products/diva/",
+        "Hive 2": "https://u-he.com/products/hive/",
+        "Presswerk": "https://u-he.com/products/presswerk/",
+        "Repro": "https://u-he.com/products/repro/",
+        "Satin": "https://u-he.com/products/satin/",
+        "Zebra 3": "https://u-he.com/products/synths/zebra3/"
       },
       "confidence": "high"
     },
@@ -241,11 +277,6 @@
       "manager": "Waves Central",
       "confidence": "high"
     },
-    "XLN Audio": {
-      "download": "https://www.xlnaudio.com/install",
-      "manager": "XLN Online Installer",
-      "confidence": "high"
-    },
     "Xfer Records": {
       "download": "https://xferrecords.com/my_account",
       "products": {
@@ -253,36 +284,9 @@
       },
       "confidence": "medium"
     },
-    "iZotope": {
-      "download": "https://www.izotope.com/pages/product-downloads",
-      "manager": "iZotope Product Portal",
-      "products": {
-        "Neutron 5": "https://www.izotope.com/products/neutron",
-        "Ozone 12 Advanced": "https://www.izotope.com/products/ozone-advanced",
-        "RX 12 Advanced": "https://www.izotope.com/products/rx-advanced"
-      },
-      "confidence": "high"
-    },
-    "oeksound": {
-      "download": "https://oeksound.com/downloads/",
-      "products": {
-        "soothe3": "https://oeksound.com/plugins/soothe3/",
-        "soothe2": "https://versioncheck.oeksound.com/plugins/soothe2/"
-      },
-      "confidence": "high"
-    },
-    "u-he": {
-      "download": "https://u-he.com/support/#downloads",
-      "products": {
-        "ACE": "https://u-he.com/products/ace/",
-        "Bazille": "https://u-he.com/products/bazille/",
-        "Diva": "https://u-he.com/products/diva/",
-        "Hive 2": "https://u-he.com/products/hive/",
-        "Presswerk": "https://u-he.com/products/presswerk/",
-        "Repro": "https://u-he.com/products/repro/",
-        "Satin": "https://u-he.com/products/satin/",
-        "Zebra 3": "https://u-he.com/products/synths/zebra3/"
-      },
+    "XLN Audio": {
+      "download": "https://www.xlnaudio.com/install",
+      "manager": "XLN Online Installer",
       "confidence": "high"
     }
   }
