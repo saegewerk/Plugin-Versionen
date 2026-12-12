@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "generated": "2026-12-10T11:55:57.010Z",
+  "generated": "2026-12-12T18:21:09.712Z",
   "plugins": [
     {
       "vendor": "Arturia",
@@ -365,9 +365,9 @@
     {
       "vendor": "Subwerk Audio",
       "name": "Plugwerk",
-      "latest": "1.2.0",
+      "latest": "1.2.1",
       "url": "https://subwerk-audio.com/downloads/",
-      "released": "2026-11-26",
+      "released": "2026-12-12",
       "source": "json"
     },
     {
@@ -433,9 +433,9 @@
       "aliases": [
         "DrumReaper"
       ],
-      "latest": "1.0.2",
+      "latest": "1.0.3",
       "url": "https://subwerk-audio.com/downloads/",
-      "released": "2026-12-10",
+      "released": "2026-12-12",
       "source": "json"
     },
     {
@@ -500,9 +500,9 @@
       "aliases": [
         "Phase Align"
       ],
-      "latest": "1.0.3",
+      "latest": "1.0.4",
       "url": "https://subwerk-audio.com/downloads/",
-      "released": "2026-12-08",
+      "released": "2026-12-12",
       "source": "json"
     },
     {
