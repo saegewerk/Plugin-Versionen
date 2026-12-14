@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "generated": "2026-12-13T17:52:38.410Z",
+  "generated": "2026-12-14T19:25:28.192Z",
   "plugins": [
     {
       "vendor": "Arturia",
@@ -433,9 +433,9 @@
       "aliases": [
         "DrumReaper"
       ],
-      "latest": "1.1.0",
+      "latest": "1.1.1",
       "url": "https://subwerk-audio.com/downloads/",
-      "released": "2026-12-13",
+      "released": "2026-12-14",
       "source": "json"
     },
     {
