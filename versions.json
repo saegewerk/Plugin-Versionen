@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "generated": "2026-12-14T19:25:28.192Z",
+  "generated": "2026-12-15T23:15:06.416Z",
   "plugins": [
     {
       "vendor": "Arturia",
@@ -376,9 +376,9 @@
       "aliases": [
         "Audio Preview"
       ],
-      "latest": "1.1.0",
+      "latest": "1.1.1",
       "url": "https://subwerk-audio.com/downloads/",
-      "released": "2026-12-09",
+      "released": "2026-12-15",
       "source": "json"
     },
     {
@@ -433,9 +433,9 @@
       "aliases": [
         "DrumReaper"
       ],
-      "latest": "1.1.1",
+      "latest": "1.1.2",
       "url": "https://subwerk-audio.com/downloads/",
-      "released": "2026-12-14",
+      "released": "2026-12-15",
       "source": "json"
     },
     {
@@ -455,9 +455,9 @@
       "aliases": [
         "LUFS Matchmaker"
       ],
-      "latest": "1.0.6",
+      "latest": "1.0.7",
       "url": "https://subwerk-audio.com/downloads/",
-      "released": "2026-12-10",
+      "released": "2026-12-15",
       "source": "json"
     },
     {
@@ -489,9 +489,9 @@
       "aliases": [
         "Mix Compare"
       ],
-      "latest": "1.1.5",
+      "latest": "1.1.6",
       "url": "https://subwerk-audio.com/downloads/",
-      "released": "2026-12-10",
+      "released": "2026-12-15",
       "source": "json"
     },
     {
