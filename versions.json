@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "generated": "2026-12-15T23:15:06.416Z",
+  "generated": "2026-12-16T14:28:52.005Z",
   "plugins": [
     {
       "vendor": "Arturia",
@@ -282,9 +282,9 @@
     {
       "vendor": "oeksound",
       "name": "soothe3",
-      "latest": "1.1.1",
+      "latest": "1.1.2",
       "url": "https://oeksound.com/plugins/soothe3/",
-      "released": "2026-12-10",
+      "released": "2026-12-16",
       "source": "html",
       "image": "https://oeksound.com/_astro/og-image-soothe3.DfkQ5UO5.jpg",
       "page": "https://oeksound.com/plugins/soothe3/"
