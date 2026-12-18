@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "generated": "2026-12-16T14:28:52.005Z",
+  "generated": "2026-12-18T09:41:43.720Z",
   "plugins": [
     {
       "vendor": "Arturia",
@@ -173,6 +173,14 @@
       "source": "recherche"
     },
     {
+      "vendor": "IK Multimedia",
+      "name": "AmpliTube 5",
+      "latest": "5.10.9",
+      "url": null,
+      "released": "2026-12-18",
+      "source": "nutzer"
+    },
+    {
       "vendor": "iZotope",
       "name": "Neutron 5",
       "aliases": [
@@ -220,6 +228,14 @@
       "source": "recherche",
       "image": "https://kilohearts.com/resources/media_dynamic/offers/phase_plant/social.png",
       "page": "https://kilohearts.com/products/phase_plant"
+    },
+    {
+      "vendor": "Klanghelm",
+      "name": "IVGI2",
+      "latest": "2.5.0",
+      "url": null,
+      "released": "2026-12-18",
+      "source": "nutzer"
     },
     {
       "vendor": "Klevgrand",
@@ -400,9 +416,9 @@
         "Plugin Exposer",
         "SW Plugin Exposer"
       ],
-      "latest": "1.0.3",
+      "latest": "1.2.0",
       "url": "https://subwerk-audio.com/downloads/",
-      "released": "2026-12-09",
+      "released": "2026-12-18",
       "source": "json"
     },
     {
