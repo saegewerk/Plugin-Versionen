@@ -608,6 +608,26 @@
     "vendor": "Subwerk Audio",
     "type": "json",
     "urls": [
+      "https://subwerk-audio.com/files/session-notes/session-notes-version.json",
+      "https://subwerk-audio.com/files/session-notes-version.json"
+    ],
+    "path": "version",
+    "download": "https://subwerk-audio.com/downloads/",
+    "products": [
+      {
+        "name": "SW Session Notes",
+        "path": "version",
+        "aliases": [
+          "Session Notes",
+          "Subwerk Session Notes"
+        ]
+      }
+    ]
+  },
+  {
+    "vendor": "Subwerk Audio",
+    "type": "json",
+    "urls": [
       "https://subwerk-audio.com/files/channel-strip-version.json"
     ],
     "path": "version",
