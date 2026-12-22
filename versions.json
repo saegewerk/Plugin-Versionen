@@ -534,6 +534,17 @@
     },
     {
       "vendor": "Subwerk Audio",
+      "name": "SW Session Notes",
+      "aliases": [
+        "Session Notes"
+      ],
+      "latest": "1.0.5",
+      "url": "https://subwerk-audio.com/downloads/",
+      "released": null,
+      "source": "meldung"
+    },
+    {
+      "vendor": "Subwerk Audio",
       "name": "SW Shootout",
       "aliases": [
         "Shootout"
