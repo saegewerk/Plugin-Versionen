@@ -628,6 +628,7 @@
     "vendor": "Subwerk Audio",
     "type": "json",
     "urls": [
+      "https://subwerk-audio.com/files/channelstrip/channel-strip-version.json",
       "https://subwerk-audio.com/files/channel-strip-version.json"
     ],
     "path": "version",
@@ -646,6 +647,7 @@
     "vendor": "Subwerk Audio",
     "type": "json",
     "urls": [
+      "https://subwerk-audio.com/files/channelstrip/channel-strip-free-version.json",
       "https://subwerk-audio.com/files/channel-strip-free-version.json"
     ],
     "path": "version",
