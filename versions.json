@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "generated": "2026-12-18T09:41:43.720Z",
+  "generated": "2026-12-22T20:07:31.114Z",
   "plugins": [
     {
       "vendor": "Arturia",
@@ -423,6 +423,28 @@
     },
     {
       "vendor": "Subwerk Audio",
+      "name": "SW Channel Strip",
+      "aliases": [
+        "Channel Strip"
+      ],
+      "latest": "1.0.10",
+      "url": "https://subwerk-audio.com/downloads/",
+      "released": "2026-12-22",
+      "source": "json"
+    },
+    {
+      "vendor": "Subwerk Audio",
+      "name": "SW Channel Strip Free",
+      "aliases": [
+        "Channel Strip Free"
+      ],
+      "latest": "1.0.10",
+      "url": "https://subwerk-audio.com/downloads/",
+      "released": "2026-12-22",
+      "source": "json"
+    },
+    {
+      "vendor": "Subwerk Audio",
       "name": "SW DAW Timer",
       "aliases": [
         "DAW Timer"
@@ -536,12 +558,13 @@
       "vendor": "Subwerk Audio",
       "name": "SW Session Notes",
       "aliases": [
-        "Session Notes"
+        "Session Notes",
+        "Subwerk Session Notes"
       ],
       "latest": "1.0.5",
       "url": "https://subwerk-audio.com/downloads/",
       "released": null,
-      "source": "meldung"
+      "source": "json"
     },
     {
       "vendor": "Subwerk Audio",
