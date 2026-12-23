@@ -1,7 +1,935 @@
 {
   "format": 1,
-  "generated": "2026-12-22T20:07:31.114Z",
+  "generated": "2026-12-23T10:11:27.251Z",
   "plugins": [
+    {
+      "vendor": "Acustica Audio",
+      "name": "ASH",
+      "latest": "3.0.5",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Acustica Audio",
+      "name": "ASHFLAT",
+      "latest": "3.0.5",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Acustica Audio",
+      "name": "ASHFLATZL",
+      "latest": "3.0.5",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Acustica Audio",
+      "name": "ASHULTRA",
+      "latest": "3.0.5",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Acustica Audio",
+      "name": "ASHULTRAFLAT",
+      "latest": "3.0.5",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Acustica Audio",
+      "name": "ASHULTRAFLATZL",
+      "latest": "3.0.5",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Acustica Audio",
+      "name": "ASHULTRAZL",
+      "latest": "3.0.5",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Acustica Audio",
+      "name": "ASHZL",
+      "latest": "3.0.5",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Acustica Audio",
+      "name": "BLONDCOMP",
+      "latest": "2.3.5",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Acustica Audio",
+      "name": "BLONDCOMPZL",
+      "latest": "2.3.5",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Acustica Audio",
+      "name": "BLONDEQ",
+      "latest": "2.3.5",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Acustica Audio",
+      "name": "BLONDEQZL",
+      "latest": "2.3.5",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Acustica Audio",
+      "name": "BLONDPRE",
+      "latest": "2.3.5",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Acustica Audio",
+      "name": "BLONDPREMIXER",
+      "latest": "2.3.5",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Acustica Audio",
+      "name": "BLONDPREMIXERZL",
+      "latest": "2.3.5",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Acustica Audio",
+      "name": "BLONDPREZL",
+      "latest": "2.3.5",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Acustica Audio",
+      "name": "COFFEE",
+      "latest": "2.3.5",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Acustica Audio",
+      "name": "COFFEECOMP",
+      "latest": "2.3.5",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Acustica Audio",
+      "name": "COFFEECOMPZL",
+      "latest": "2.3.5",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Acustica Audio",
+      "name": "COFFEEEQ",
+      "latest": "2.3.5",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Acustica Audio",
+      "name": "COFFEEEQZL",
+      "latest": "2.3.5",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Acustica Audio",
+      "name": "COFFEEPRE",
+      "latest": "2.3.5",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Acustica Audio",
+      "name": "COFFEEPREZL",
+      "latest": "2.3.5",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Acustica Audio",
+      "name": "COFFEEPUN",
+      "latest": "2.3.5",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Acustica Audio",
+      "name": "COFFEEPUNZL",
+      "latest": "2.3.5",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Acustica Audio",
+      "name": "COFFEEZL",
+      "latest": "2.3.5",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Acustica Audio",
+      "name": "CORALBAXTER",
+      "latest": "2.3.5",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Acustica Audio",
+      "name": "CORALBAXTERZL",
+      "latest": "2.3.5",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Acustica Audio",
+      "name": "CREAM2COMP",
+      "latest": "2.3.5",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Acustica Audio",
+      "name": "CREAM2COMPZL",
+      "latest": "2.3.5",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Acustica Audio",
+      "name": "CREAM2EQ",
+      "latest": "2.3.5",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Acustica Audio",
+      "name": "CREAM2EQZL",
+      "latest": "2.3.5",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Acustica Audio",
+      "name": "CREAM2PRE",
+      "latest": "2.3.5",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Acustica Audio",
+      "name": "CREAM2PREZL",
+      "latest": "2.3.5",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Acustica Audio",
+      "name": "CREAM3",
+      "latest": "3.0.5",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Acustica Audio",
+      "name": "CREAM3ZL",
+      "latest": "3.0.5",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Acustica Audio",
+      "name": "DRUMA",
+      "latest": "3.0.1",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Acustica Audio",
+      "name": "DRUMAZL",
+      "latest": "3.0.1",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Acustica Audio",
+      "name": "EL REY2",
+      "latest": "3.0.4",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Acustica Audio",
+      "name": "EL REY2 STEREO",
+      "latest": "3.0.4",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Acustica Audio",
+      "name": "EL REY2 STEREOZL",
+      "latest": "3.0.4",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Acustica Audio",
+      "name": "EL REY2ZL",
+      "latest": "3.0.4",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Acustica Audio",
+      "name": "FIRETHEASH",
+      "latest": "3.0.5",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Acustica Audio",
+      "name": "FIRETHEASHZL",
+      "latest": "3.0.5",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Acustica Audio",
+      "name": "FIRETHEBASS",
+      "latest": "3.0.1",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Acustica Audio",
+      "name": "FIRETHEBASSZL",
+      "latest": "3.0.1",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Acustica Audio",
+      "name": "FIRETHEBUSPLUS",
+      "latest": "2.3.5",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Acustica Audio",
+      "name": "FIRETHEBUSPLUSZL",
+      "latest": "2.3.5",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Acustica Audio",
+      "name": "FIRETHEEXP",
+      "latest": "3.0.1",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Acustica Audio",
+      "name": "FIRETHEEXPZL",
+      "latest": "3.0.1",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Acustica Audio",
+      "name": "FIRETHEHP",
+      "latest": "2.3.5",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Acustica Audio",
+      "name": "FIRETHEHPZL",
+      "latest": "2.3.5",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Acustica Audio",
+      "name": "FIRETHELP",
+      "latest": "2.3.5",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Acustica Audio",
+      "name": "FIRETHELPZL",
+      "latest": "2.3.5",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Acustica Audio",
+      "name": "FIRETHEPAN",
+      "latest": "3.0.3",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Acustica Audio",
+      "name": "FIRETHEPANZL",
+      "latest": "3.0.3",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Acustica Audio",
+      "name": "FIRETHEPUMP",
+      "latest": "2.3.5",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Acustica Audio",
+      "name": "FIRETHEPUMPZL",
+      "latest": "2.3.5",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Acustica Audio",
+      "name": "FIRETHETILT",
+      "latest": "2.3.5",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Acustica Audio",
+      "name": "FIRETHETILTZL",
+      "latest": "2.3.5",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Acustica Audio",
+      "name": "GREEN4EQST",
+      "latest": "2.3.5",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Acustica Audio",
+      "name": "GREEN4EQSTZL",
+      "latest": "2.3.5",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Acustica Audio",
+      "name": "GREEN5EQMX",
+      "latest": "3.0.2",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Acustica Audio",
+      "name": "GREEN5EQMXZL",
+      "latest": "3.0.2",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Acustica Audio",
+      "name": "GREEN5EQTST",
+      "latest": "3.0.2",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Acustica Audio",
+      "name": "GREEN5EQTSTZL",
+      "latest": "3.0.2",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Acustica Audio",
+      "name": "GREEN5ZENCMP",
+      "latest": "3.0.2",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Acustica Audio",
+      "name": "GREEN5ZENCMPZL",
+      "latest": "3.0.2",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Acustica Audio",
+      "name": "GREEN5ZENEQ",
+      "latest": "3.0.2",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Acustica Audio",
+      "name": "GREEN5ZENEQZL",
+      "latest": "3.0.2",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "ADPTR",
+      "name": "ADPTR Hype",
+      "latest": "1.5.0",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Adptr",
+      "name": "ADPTR StreamLiner",
+      "latest": "1.1.0",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Adptraudio",
+      "name": "ADPTR Sculpt",
+      "latest": "1.3.0",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Ample Sound",
+      "name": "ABU3",
+      "latest": "3.4.0",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Antares Audio Technologies",
+      "name": "Auto-Key",
+      "latest": "2.6.0.84",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Antares Audio Technologies",
+      "name": "Auto-Tune EFX+",
+      "latest": "10.6.1.85",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Antares Audio Technologies",
+      "name": "AutoTune",
+      "latest": "1.2.0.1349",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Arturia",
+      "name": "Analog Lab V",
+      "latest": "5.12.4.6686",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Arturia",
+      "name": "ARP 2600 V3",
+      "latest": "3.13.4.6366",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Arturia",
+      "name": "Augmented STRINGS",
+      "latest": "2.0.2.6369",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Arturia",
+      "name": "Augmented VOICES",
+      "latest": "2.0.2.6369",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Arturia",
+      "name": "B-3 V2",
+      "latest": "2.9.5.6366",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Arturia",
+      "name": "Buchla Easel V",
+      "latest": "1.13.4.6366",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Arturia",
+      "name": "Bus EXCITER-104",
+      "latest": "1.0.1.6566",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Arturia",
+      "name": "Bus FORCE",
+      "latest": "1.4.1.6566",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Arturia",
+      "name": "Bus PEAK",
+      "latest": "1.0.1.6566",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Arturia",
+      "name": "Bus TRANSIENT",
+      "latest": "1.0.1.6566",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Arturia",
+      "name": "Chorus DIMENSION-D",
+      "latest": "1.5.1.6566",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Arturia",
+      "name": "Chorus JUN-6",
+      "latest": "1.5.1.6566",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Arturia",
+      "name": "Clavinet V",
+      "latest": "1.13.4.6366",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Arturia",
+      "name": "CMI V",
+      "latest": "1.13.4.6366",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Arturia",
+      "name": "Comp DIODE-609",
+      "latest": "1.4.1.6566",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Arturia",
+      "name": "Comp FET-76",
+      "latest": "1.7.1.6566",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Arturia",
+      "name": "Comp TUBE-STA",
+      "latest": "1.7.1.6566",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Arturia",
+      "name": "Comp VCA-65",
+      "latest": "1.7.1.6566",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Arturia",
+      "name": "CS-80 V4",
+      "latest": "4.3.4.6366",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Arturia",
+      "name": "CZ V",
+      "latest": "1.9.4.6366",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Arturia",
+      "name": "Delay BRIGADE",
+      "latest": "1.7.1.6566",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Arturia",
+      "name": "Delay ETERNITY",
+      "latest": "1.7.1.6566",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Arturia",
+      "name": "Delay TAPE-201",
+      "latest": "1.7.1.6566",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Arturia",
+      "name": "Dist COLDFIRE",
+      "latest": "1.2.1.6566",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Arturia",
+      "name": "Dist OPAMP-21",
+      "latest": "1.2.1.6566",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Arturia",
+      "name": "Dist TUBE-CULTURE",
+      "latest": "1.2.1.6566",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Arturia",
+      "name": "DX7 V",
+      "latest": "1.13.4.6366",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Arturia",
+      "name": "Efx AMBIENT",
+      "latest": "1.0.0.6577",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Arturia",
+      "name": "Efx FRAGMENTS",
+      "latest": "1.3.1.6566",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Arturia",
+      "name": "Efx MOTIONS",
+      "latest": "1.1.1.6566",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Arturia",
+      "name": "Efx REFRACT",
+      "latest": "1.1.1.6566",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Arturia",
+      "name": "Emulator II V",
+      "latest": "1.6.4.6366",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Arturia",
+      "name": "EQ SITRAL-295",
+      "latest": "1.4.1.6566",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Arturia",
+      "name": "Farfisa V",
+      "latest": "1.13.4.6366",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Arturia",
+      "name": "Filter M12",
+      "latest": "1.8.1.6566",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Arturia",
+      "name": "Filter MINI",
+      "latest": "1.9.1.6566",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Arturia",
+      "name": "Filter MS-20",
+      "latest": "1.2.1.6566",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Arturia",
+      "name": "Filter SEM",
+      "latest": "1.8.1.6566",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Arturia",
+      "name": "Flanger BL-20",
+      "latest": "1.5.1.6566",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
     {
       "vendor": "Arturia",
       "name": "Pigments",
@@ -37,12 +965,44 @@
       "source": "recherche"
     },
     {
+      "vendor": "Bettermaker",
+      "name": "Bettermaker EQ232D",
+      "latest": "1.1.0",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Bluecataudio",
+      "name": "BC PatchWork Synth VST3",
+      "latest": "2.75",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Bluecataudio",
+      "name": "BC PatchWork VST3",
+      "latest": "2.75",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
       "vendor": "Cableguys",
       "name": "ShaperBox 3",
       "latest": "3.6.3",
       "url": "https://www.kvraudio.com/product/shaperbox-by-cableguys",
       "released": null,
       "source": "recherche"
+    },
+    {
+      "vendor": "Cut Classic",
+      "name": "Cut Classic High Flyer",
+      "latest": "1.0.0",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
     },
     {
       "vendor": "D16 Group",
@@ -59,6 +1019,62 @@
       "url": "https://www.kvraudio.com/product/toraverb-2-by-d16-group",
       "released": null,
       "source": "recherche"
+    },
+    {
+      "vendor": "Dearreality",
+      "name": "dearVR music",
+      "latest": "1.10.0",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Dearreality",
+      "name": "dearVR pro",
+      "latest": "1.10.0",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Eiosis",
+      "name": "Eiosis AirEQ Premium",
+      "latest": "1.2.11",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Eiosis",
+      "name": "Eiosis AirEQ Premium 5.1",
+      "latest": "1.2.11",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Eiosis",
+      "name": "Eiosis E2Deesser",
+      "latest": "1.1.10",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Eventide",
+      "name": "2016 Stereo Room",
+      "latest": "3.7.11",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Eventide",
+      "name": "Blackhole",
+      "latest": "3.11.4",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
     },
     {
       "vendor": "Eventide",
@@ -165,6 +1181,30 @@
       "source": "recherche"
     },
     {
+      "vendor": "Fiedler audio",
+      "name": "fiedler audio stage",
+      "latest": "1.2.0",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "forwardaudio",
+      "name": "faGuitarAlign",
+      "latest": "1.0",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "FractalAudioSystems",
+      "name": "FullertonComplete",
+      "latest": "1.0.1",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
       "vendor": "Goodhertz",
       "name": "Vulf Compressor",
       "latest": "3.14.1",
@@ -173,11 +1213,211 @@
       "source": "recherche"
     },
     {
+      "vendor": "Harrison Audio",
+      "name": "Harrison 32Classic Channel Strip",
+      "latest": "2.0.20",
+      "url": "https://harrisonaudio.com/",
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Harrison Audio",
+      "name": "Harrison DeNoiser",
+      "latest": "1.0.12",
+      "url": "https://www.solidstatelogic.com/",
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Harrison Audio",
+      "name": "Harrison Tape Saturator",
+      "latest": "1.1.4",
+      "url": "https://harrisonaudio.com/",
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Harrisonaudio",
+      "name": "Harrison_32Bus",
+      "latest": "2.1.0",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Harrisonaudio",
+      "name": "Harrison_BassFlow",
+      "latest": "3.1.0",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Harrisonaudio",
+      "name": "Harrison_De-Esser",
+      "latest": "5.1.0",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Harrisonaudio",
+      "name": "Harrison_DrumFlow",
+      "latest": "2.1.0",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Harrisonaudio",
+      "name": "Harrison_DynoMite",
+      "latest": "1.1.0",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Harrisonaudio",
+      "name": "Harrison_FasTrack",
+      "latest": "2.1.0",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Harrisonaudio",
+      "name": "Harrison_LegacyEQ",
+      "latest": "5.1.0",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Harrisonaudio",
+      "name": "Harrison_LookaheadCompressor",
+      "latest": "1.1.0",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Harrisonaudio",
+      "name": "Harrison_MasteringEQ",
+      "latest": "5.1.0",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Harrisonaudio",
+      "name": "Harrison_MicroGlide",
+      "latest": "1.1.0",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Harrisonaudio",
+      "name": "Harrison_MPCChannelStrip",
+      "latest": "5.1.0",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Harrisonaudio",
+      "name": "Harrison_MPCCompressor",
+      "latest": "1.1.0",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Harrisonaudio",
+      "name": "Harrison_MPCSpectralCompressor",
+      "latest": "3.1.0",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Harrisonaudio",
+      "name": "Harrison_MultiBandCompressor",
+      "latest": "4.1.0",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Harrisonaudio",
+      "name": "Harrison_SpectralGate",
+      "latest": "1.1.0",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Harrisonaudio",
+      "name": "Harrison_StunningPhaser",
+      "latest": "1.1.0",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Harrisonaudio",
+      "name": "Harrison_TremoloPanner",
+      "latest": "1.1.0",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Harrisonaudio",
+      "name": "Harrison_VocalFlow",
+      "latest": "3.1.0",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "HMD",
+      "name": "Black Vortex",
+      "latest": "1.0.0",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
       "vendor": "IK Multimedia",
       "name": "AmpliTube 5",
       "latest": "5.10.9",
       "url": null,
       "released": "2026-12-18",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "IK Multimedia",
+      "name": "TONEX",
+      "latest": "1.12.1",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "iZotope",
+      "name": "Aurora",
+      "latest": "1.0.0",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "iZotope",
+      "name": "Equinox",
+      "latest": "1.0.0",
+      "url": null,
+      "released": "2026-12-23",
       "source": "nutzer"
     },
     {
@@ -220,6 +1460,22 @@
       "page": "https://www.izotope.com/en/products/rx.html"
     },
     {
+      "vendor": "Kilohearts AB",
+      "name": "Disperser",
+      "latest": "2.4.4",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Kilohearts AB",
+      "name": "Faturator",
+      "latest": "2.4.4",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
       "vendor": "Kilohearts",
       "name": "Phase Plant",
       "latest": "2.4.6",
@@ -235,6 +1491,14 @@
       "latest": "2.5.0",
       "url": null,
       "released": "2026-12-18",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Klevgrand",
+      "name": "Borsta",
+      "latest": "1.0.0",
+      "url": null,
+      "released": "2026-12-23",
       "source": "nutzer"
     },
     {
@@ -268,6 +1532,96 @@
       "page": "https://www.thehouseofkush.com/products/ubk-2"
     },
     {
+      "vendor": "Leapwing Audio",
+      "name": "DynOne3",
+      "latest": "3.12.7",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Lindellaudio",
+      "name": "6X-500",
+      "latest": "1.2.2",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Lindellaudio",
+      "name": "7X-500",
+      "latest": "1.2.2",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Lindellaudio",
+      "name": "ChannelX",
+      "latest": "1.2.2",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "LiquidSonics",
+      "name": "Cinematic Rooms Professional",
+      "latest": "1.3.9",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Mastering the Mix",
+      "name": "ANIMATE",
+      "latest": "1.1.9",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Mastering the Mix",
+      "name": "BASSROOM",
+      "latest": "1.1.1",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Mastering the Mix",
+      "name": "FASTERMASTER",
+      "latest": "1.0.8",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Mastering the Mix",
+      "name": "FUSER",
+      "latest": "1.0.5",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "MetricHalo",
+      "name": "CGII",
+      "latest": "4.0.89.253",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Musik Hack",
+      "name": "FUEL",
+      "latest": "1.0.11",
+      "url": "https://www.musikhack.com/",
+      "released": "2026-12-23",
+      "source": "nutzer",
+      "image": "https://static.musikhack.com/static/website/img/Fuel/fuel.dcea72b72e73.jpg",
+      "page": "https://www.musikhack.com/products/fuel"
+    },
+    {
       "vendor": "Native Instruments",
       "name": "Kontakt 8",
       "latest": "8.13.1",
@@ -286,6 +1640,94 @@
       "source": "recherche",
       "image": "https://www.native-instruments.com/cdn/shop/files/Massive-XL-featured-image.png?v=1792584824",
       "page": "https://www.native-instruments.com/en/products/komplete/synths/massive-x/"
+    },
+    {
+      "vendor": "Nembrini Audio S.R.L",
+      "name": "Doubler",
+      "latest": "1.0.1",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "NeuralDSP",
+      "name": "Archetype John Mayer X",
+      "latest": "1.0.0",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Newfangledaudio",
+      "name": "Articulate",
+      "latest": "1.1.4",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "NoiseAsh Audio",
+      "name": "Action Delay",
+      "latest": "1.3.9",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "NoiseAsh Audio",
+      "name": "Action Filter",
+      "latest": "1.3.9",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "NoiseAsh Audio",
+      "name": "Action Phaser",
+      "latest": "1.3.9",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "NoiseAsh Audio",
+      "name": "Action Tremolo",
+      "latest": "1.3.5",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "NoiseAsh Audio",
+      "name": "Devastator",
+      "latest": "1.3.9",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "NoiseAsh Audio",
+      "name": "FrozenVerb",
+      "latest": "1.3.9",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "NoiseWorks",
+      "name": "DynAssist",
+      "latest": "2.2.12",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Oeksound",
+      "name": "bloom",
+      "latest": "1.0.8",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
     },
     {
       "vendor": "oeksound",
@@ -326,6 +1768,254 @@
       "page": "https://output.com/products/portal"
     },
     {
+      "vendor": "PGMusic",
+      "name": "Band-in-a-Box DAW Plugin",
+      "latest": "5.5.6",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Plugin Alliance",
+      "name": "Acme Opticom XLA-3",
+      "latest": "1.11.1",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Plugin Alliance",
+      "name": "ADA Flanger",
+      "latest": "1.6.0",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Plugin Alliance",
+      "name": "ADA STD-1 Stereo Tapped Delay",
+      "latest": "1.6.0",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Plugin Alliance",
+      "name": "ADPTR MetricAB",
+      "latest": "1.5.0",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Plugin Alliance",
+      "name": "ADPTR Utopia",
+      "latest": "1.0.0",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Plugin Alliance",
+      "name": "AMEK EQ 200",
+      "latest": "1.5.0",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Plugin Alliance",
+      "name": "AMEK EQ 250",
+      "latest": "1.2.0",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Plugin Alliance",
+      "name": "AMEK Mastering Compressor",
+      "latest": "1.2.0",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Plugin Alliance",
+      "name": "Ampeg B15N",
+      "latest": "1.6.0",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Plugin Alliance",
+      "name": "Ampeg SVT3Pro",
+      "latest": "1.6.0",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Plugin Alliance",
+      "name": "Ampeg SVTVR",
+      "latest": "1.6.0",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Plugin Alliance",
+      "name": "Ampeg SVTVR Classic",
+      "latest": "1.6.0",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Plugin Alliance",
+      "name": "Ampeg V4B",
+      "latest": "1.6.0",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Plugin Alliance",
+      "name": "Apogee Clearmountain 8068",
+      "latest": "1.20.0",
+      "url": "https://www.apogeedigital.com/",
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Plugin Alliance",
+      "name": "Apogee Clearmountain Dance",
+      "latest": "1.18.0",
+      "url": "https://www.apogeedigital.com/",
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Plugin Alliance",
+      "name": "Apogee Clearmountain Domain",
+      "latest": "1.4.0",
+      "url": "https://apogeedigital.com/",
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Plugin Alliance",
+      "name": "Apogee Clearmountain Phases",
+      "latest": "1.1.0",
+      "url": "https://www.apogeedigital.com/",
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Plugin Alliance",
+      "name": "Apogee Clearmountain Spaces",
+      "latest": "1.1.0",
+      "url": "https://www.apogeedigital.com/",
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Plugin Alliance",
+      "name": "Apogee ECS2 Channel Strip",
+      "latest": "2.0.0",
+      "url": "https://apogeedigital.com/",
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Plugin Alliance",
+      "name": "Apogee EQP-1A",
+      "latest": "3.2.0",
+      "url": "http://www.apogeedigital.com/",
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Plugin Alliance",
+      "name": "Apogee MEQ-5",
+      "latest": "3.3.0",
+      "url": "http://www.apogeedigital.com/",
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Plugin Alliance",
+      "name": "Apogee Opto-3A",
+      "latest": "3.2.0",
+      "url": "https://www.apogeedigital.com/",
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Plugin Alliance",
+      "name": "Apogee Soft Limit",
+      "latest": "1.1.0",
+      "url": "https://apogeedigital.com/",
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Plugin Alliance",
+      "name": "Bettermaker BM60",
+      "latest": "1.0.1",
+      "url": "https://www.bettermaker.com/",
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Plugin Alliance",
+      "name": "Bettermaker C502V DSP",
+      "latest": "1.0.0",
+      "url": "http://www.bettermaker.eu/",
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Plugin Alliance",
+      "name": "Bettermaker Mastering Compressor DSP",
+      "latest": "1.0.0",
+      "url": "http://www.bettermaker.eu/",
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Plugin Alliance",
+      "name": "Bettermaker Passive Equalizer",
+      "latest": "1.0.0",
+      "url": "http://www.bettermaker.eu/",
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Plugin Alliance",
+      "name": "Black Box Analog Design HG-2",
+      "latest": "1.10.0",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Plugin Alliance",
+      "name": "Black Box Analog Design HG-2MS",
+      "latest": "1.4.0",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Plugin Alliance",
+      "name": "Black Box Analog Design HG-Q",
+      "latest": "1.0.1",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
       "vendor": "Plugin Alliance",
       "name": "Brainworx bx_console SSL 4000 E",
       "latest": "1.8.0",
@@ -334,6 +2024,782 @@
       "source": "recherche",
       "image": "https://www.plugin-alliance.com/cdn/shop/files/productimage-300373_f5942771-0897-4d7f-8955-7795f96295a3.png?v=1745913955",
       "page": "https://www.plugin-alliance.com/en/products/bx_console_ssl_4000_e.html"
+    },
+    {
+      "vendor": "Plugin Alliance",
+      "name": "bx_2098 EQ",
+      "latest": "1.9.0",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Plugin Alliance",
+      "name": "bx_aura",
+      "latest": "1.1.0",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Plugin Alliance",
+      "name": "bx_bassdude",
+      "latest": "1.12.0",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Plugin Alliance",
+      "name": "bx_blackdist2",
+      "latest": "1.10.0",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Plugin Alliance",
+      "name": "bx_bluechorus2",
+      "latest": "1.12.0",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Plugin Alliance",
+      "name": "bx_boom",
+      "latest": "2.16.1",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Plugin Alliance",
+      "name": "bx_boom V3",
+      "latest": "3.0.0",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Plugin Alliance",
+      "name": "bx_cleansweep Pro",
+      "latest": "1.11.1",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Plugin Alliance",
+      "name": "bx_cleansweep V2",
+      "latest": "2.17.0",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Plugin Alliance",
+      "name": "bx_clipper",
+      "latest": "1.1.0",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Plugin Alliance",
+      "name": "bx_console AMEK 200",
+      "latest": "1.1.3",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Plugin Alliance",
+      "name": "bx_console AMEK 9099",
+      "latest": "1.4.0",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Plugin Alliance",
+      "name": "bx_console Focusrite SC",
+      "latest": "1.6.0",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Plugin Alliance",
+      "name": "bx_console N",
+      "latest": "1.10.1",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Plugin Alliance",
+      "name": "bx_console SSL 4000 E",
+      "latest": "1.8.0",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Plugin Alliance",
+      "name": "bx_console SSL 4000 G",
+      "latest": "1.8.0",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Plugin Alliance",
+      "name": "bx_console SSL 9000 J",
+      "latest": "1.5.0",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Plugin Alliance",
+      "name": "bx_control V2",
+      "latest": "2.16.1",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Plugin Alliance",
+      "name": "bx_crispyscale",
+      "latest": "1.1.0",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Plugin Alliance",
+      "name": "bx_crispytuner",
+      "latest": "1.1.0",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Plugin Alliance",
+      "name": "bx_delay2500",
+      "latest": "1.9.0",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Plugin Alliance",
+      "name": "bx_digital V3",
+      "latest": "3.11.0",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Plugin Alliance",
+      "name": "bx_digital V3 mix",
+      "latest": "3.11.0",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Plugin Alliance",
+      "name": "bx_distorange",
+      "latest": "1.12.0",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Plugin Alliance",
+      "name": "bx_dynEQ V2",
+      "latest": "2.18.0",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Plugin Alliance",
+      "name": "bx_dynEQ V2 Mono",
+      "latest": "2.18.0",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Plugin Alliance",
+      "name": "bx_enhancer",
+      "latest": "1.2.0",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Plugin Alliance",
+      "name": "bx_glue",
+      "latest": "1.1.0",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Plugin Alliance",
+      "name": "bx_greenscreamer",
+      "latest": "1.12.0",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Plugin Alliance",
+      "name": "bx_hybrid V2",
+      "latest": "2.14.0",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Plugin Alliance",
+      "name": "bx_hybrid V2 mix",
+      "latest": "2.14.0",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Plugin Alliance",
+      "name": "bx_limiter",
+      "latest": "1.16.1",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Plugin Alliance",
+      "name": "bx_limiter True Peak",
+      "latest": "1.3.0",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Plugin Alliance",
+      "name": "bx_masterdesk",
+      "latest": "1.8.0",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Plugin Alliance",
+      "name": "bx_masterdesk Classic",
+      "latest": "1.8.0",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Plugin Alliance",
+      "name": "bx_masterdesk Pro",
+      "latest": "1.3.0",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Plugin Alliance",
+      "name": "bx_masterdesk True Peak",
+      "latest": "1.2.0",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Plugin Alliance",
+      "name": "bx_megadual",
+      "latest": "1.13.0",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Plugin Alliance",
+      "name": "bx_megasingle",
+      "latest": "1.13.0",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Plugin Alliance",
+      "name": "bx_metal2",
+      "latest": "1.10.0",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Plugin Alliance",
+      "name": "bx_meter",
+      "latest": "1.18.0",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Plugin Alliance",
+      "name": "bx_oberhausen",
+      "latest": "1.7.0",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Plugin Alliance",
+      "name": "bx_opto",
+      "latest": "1.11.0",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Plugin Alliance",
+      "name": "bx_opto Pedal",
+      "latest": "1.11.0",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Plugin Alliance",
+      "name": "bx_panEQ",
+      "latest": "1.10.0",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Plugin Alliance",
+      "name": "bx_pulsar",
+      "latest": "1.0.1",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Plugin Alliance",
+      "name": "bx_refinement",
+      "latest": "1.12.1",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Plugin Alliance",
+      "name": "bx_refinement V3",
+      "latest": "3.0.0",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Plugin Alliance",
+      "name": "bx_rockergain100",
+      "latest": "1.4.0",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Plugin Alliance",
+      "name": "bx_rockrack V3",
+      "latest": "3.10.0",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Plugin Alliance",
+      "name": "bx_rockrack V3 Player",
+      "latest": "3.10.0",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Plugin Alliance",
+      "name": "bx_rooMS",
+      "latest": "1.10.0",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Plugin Alliance",
+      "name": "bx_saturator V2",
+      "latest": "2.13.1",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Plugin Alliance",
+      "name": "bx_shredspread",
+      "latest": "1.19.0",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Plugin Alliance",
+      "name": "bx_solo",
+      "latest": "1.16.2",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Plugin Alliance",
+      "name": "bx_stereomaker",
+      "latest": "1.15.0",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Plugin Alliance",
+      "name": "bx_subfilter",
+      "latest": "1.10.0",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Plugin Alliance",
+      "name": "bx_subsynth",
+      "latest": "1.10.0",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Plugin Alliance",
+      "name": "bx_tonebox",
+      "latest": "1.0.0",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Plugin Alliance",
+      "name": "bx_townhouse Buss Compressor",
+      "latest": "1.9.0",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Plugin Alliance",
+      "name": "bx_tuner",
+      "latest": "1.12.0",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Plugin Alliance",
+      "name": "bx_XL V3",
+      "latest": "3.1.0",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Plugin Alliance",
+      "name": "bx_yellowdrive",
+      "latest": "1.12.0",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Plugin Alliance",
+      "name": "Chandler GAV19T",
+      "latest": "1.12.0",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Plugin Alliance",
+      "name": "Dangerous BAX EQ Master",
+      "latest": "1.11.0",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Plugin Alliance",
+      "name": "Dangerous BAX EQ Mix",
+      "latest": "1.11.0",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Plugin Alliance",
+      "name": "Diezel Herbert",
+      "latest": "1.6.0",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Plugin Alliance",
+      "name": "Diezel VH4",
+      "latest": "1.6.1",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Plugin Alliance",
+      "name": "DS Tantra 2",
+      "latest": "2.0.2",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Plugin Alliance",
+      "name": "DS Thorn",
+      "latest": "1.3.3",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Plugin Alliance",
+      "name": "elysia alpha compressor V2",
+      "latest": "2.2.0",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Plugin Alliance",
+      "name": "elysia alpha master",
+      "latest": "1.17.1",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Plugin Alliance",
+      "name": "elysia alpha mix",
+      "latest": "1.17.1",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Plugin Alliance",
+      "name": "elysia karacter master",
+      "latest": "1.11.0",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Plugin Alliance",
+      "name": "elysia karacter mix",
+      "latest": "1.11.0",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Plugin Alliance",
+      "name": "elysia mpressor",
+      "latest": "1.17.0",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Plugin Alliance",
+      "name": "elysia museq Master",
+      "latest": "1.15.0",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Plugin Alliance",
+      "name": "elysia museq Mix",
+      "latest": "1.15.0",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Plugin Alliance",
+      "name": "elysia niveau filter",
+      "latest": "1.18.0",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Plugin Alliance",
+      "name": "elysia nvelope",
+      "latest": "1.12.0",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Plugin Alliance",
+      "name": "ENGL E646 VS",
+      "latest": "1.13.0",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Plugin Alliance",
+      "name": "ENGL E765 RT",
+      "latest": "1.12.0",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Plugin Alliance",
+      "name": "ENGL Savage 120",
+      "latest": "1.4.0",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Plugin Alliance",
+      "name": "fiedler audio splat",
+      "latest": "1.0.0",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Plugin Alliance",
+      "name": "Friedman BE100",
+      "latest": "1.5.0",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Plugin Alliance",
+      "name": "Friedman Buxom Betty",
+      "latest": "1.3.0",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Plugin Alliance",
+      "name": "Friedman DS40",
+      "latest": "1.5.0",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Plugin Alliance",
+      "name": "Fuchs Overdrive Supreme 50",
+      "latest": "1.4.0",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Plugin Alliance",
+      "name": "Fuchs Train II",
+      "latest": "1.4.0",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Plugin Alliance",
+      "name": "Gallien Krueger 800RB",
+      "latest": "1.4.0",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Plugin Alliance",
+      "name": "Harris Doyle Natalus DSCEQ",
+      "latest": "1.2.0",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Pluginalliance",
+      "name": "elysia phils cascade",
+      "latest": "1.3.0",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Process",
+      "name": "Decibel",
+      "latest": "1.3.4",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Schwabe Digital",
+      "name": "Gold Clip",
+      "latest": "1.5.0",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Schwabe Digital",
+      "name": "Gold Clip Track",
+      "latest": "1.5.0",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Slate Digital",
+      "name": "FG-X 2",
+      "latest": "1.0.11",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Slatedigital",
+      "name": "Fresh Air",
+      "latest": "1.1.1",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
     },
     {
       "vendor": "Softube",
@@ -347,6 +2813,14 @@
     },
     {
       "vendor": "Sonible",
+      "name": "entropyEQ",
+      "latest": "1.0.6",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Sonible",
       "name": "smart:EQ 4",
       "latest": "1.1.1",
       "url": "https://www.sonible.com/smarteq4/",
@@ -354,6 +2828,62 @@
       "source": "html",
       "image": "https://www.sonible.com/app/uploads/2026/10/smartEQ4_product-image.png",
       "page": "https://www.sonible.com/smarteq4/"
+    },
+    {
+      "vendor": "Sonicacademy",
+      "name": "ANA 2",
+      "latest": "2.5.6",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Sonimus",
+      "name": "AConsole",
+      "latest": "1.1.0",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Sound Radix",
+      "name": "Auto-Align 2",
+      "latest": "2.2.1",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "SoundRadix",
+      "name": "AutoAlign",
+      "latest": "1.6.4",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Soundtheory",
+      "name": "Gullfoss",
+      "latest": "1.11.9",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Soundtheory",
+      "name": "Gullfoss Live",
+      "latest": "1.11.9",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Soundtheory",
+      "name": "Gullfoss Master",
+      "latest": "1.11.9",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
     },
     {
       "vendor": "Soundtoys",
@@ -377,6 +2907,62 @@
       "source": "recherche",
       "image": "https://res.cloudinary.com/splice/image/upload/f_auto,q_auto/v1/app-assets/general/og-image",
       "page": "https://labs.spitfireaudio.com/"
+    },
+    {
+      "vendor": "Steinberg",
+      "name": "Groove Agent SE",
+      "latest": "6.0.30.1098",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Steinberg",
+      "name": "HALion Sonic",
+      "latest": "7.1.51.1043",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Strymon",
+      "name": "BigSky",
+      "latest": "1.2.0",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Strymon",
+      "name": "Cloudburst",
+      "latest": "1.0.1",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Strymon",
+      "name": "Deco",
+      "latest": "1.0.0",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Strymon",
+      "name": "DIG",
+      "latest": "1.0.1",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Strymon",
+      "name": "El Capistan",
+      "latest": "1.0.2",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
     },
     {
       "vendor": "Subwerk Audio",
@@ -527,9 +3113,9 @@
       "aliases": [
         "Mix Compare"
       ],
-      "latest": "1.1.6",
+      "latest": "1.1.7",
       "url": "https://subwerk-audio.com/downloads/",
-      "released": "2026-12-15",
+      "released": "2026-12-23",
       "source": "json"
     },
     {
@@ -561,9 +3147,9 @@
         "Session Notes",
         "Subwerk Session Notes"
       ],
-      "latest": "1.0.5",
+      "latest": "1.0.6",
       "url": "https://subwerk-audio.com/downloads/",
-      "released": null,
+      "released": "2026-12-23",
       "source": "json"
     },
     {
@@ -584,9 +3170,9 @@
         "SpecGeek",
         "Subwerk SpecGeek"
       ],
-      "latest": "1.11",
+      "latest": "1.12",
       "url": "https://subwerk-audio.com/downloads/",
-      "released": "2026-12-08",
+      "released": "2026-12-23",
       "source": "json"
     },
     {
@@ -595,9 +3181,9 @@
       "aliases": [
         "SpecGeek Free"
       ],
-      "latest": "1.11",
+      "latest": "1.12",
       "url": "https://subwerk-audio.com/downloads/",
-      "released": "2026-12-08",
+      "released": "2026-12-23",
       "source": "json"
     },
     {
@@ -640,6 +3226,14 @@
       "source": "html",
       "image": "https://tal-software.com/images/products/tal-u-no-lx-03.jpg",
       "page": "https://tal-software.com/products/tal-u-no-lx"
+    },
+    {
+      "vendor": "TBProAudio",
+      "name": "DSEQ3",
+      "latest": "3.9.14",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
     },
     {
       "vendor": "Tokyo Dawn Records",
@@ -770,6 +3364,14 @@
       "source": "html"
     },
     {
+      "vendor": "UnitedPlugins",
+      "name": "FrontDAW",
+      "latest": "4.4",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
       "vendor": "Universal Audio",
       "name": "UADx 1176 FET Compressor",
       "aliases": [
@@ -851,6 +3453,1246 @@
       "page": "https://vital.audio/"
     },
     {
+      "vendor": "Vochlea",
+      "name": "Dubler Midi Capture",
+      "latest": "1.3.1",
+      "url": "https://www.vochlea.com/",
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "W.A.Production",
+      "name": "BassShaper",
+      "latest": "1.0.1",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "W.A.Production",
+      "name": "Deres",
+      "latest": "1.0.0",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "W.A.Production",
+      "name": "Detroubler",
+      "latest": "1.0.0",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "W.A.Production",
+      "name": "Fundamental Bass",
+      "latest": "2.1.0",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Waves",
+      "name": "Abbey Road Chambers 17.9.43",
+      "latest": "17.9.43",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Waves",
+      "name": "Abbey Road RS124 17.9.43",
+      "latest": "17.9.43",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Waves",
+      "name": "Abbey Road Saturator 17.9.43",
+      "latest": "17.9.43",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Waves",
+      "name": "Abbey Road Studio 3 14.12.90",
+      "latest": "14.12.90",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Waves",
+      "name": "Abbey Road Studio 3 15.5.79",
+      "latest": "15.5.79",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Waves",
+      "name": "Abbey Road Studio 3 16.7.33",
+      "latest": "16.7.33",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Waves",
+      "name": "Abbey Road Studio 3 17.9.43",
+      "latest": "17.9.43",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Waves",
+      "name": "Abbey Road TG Mastering Chain 17.9.43",
+      "latest": "17.9.43",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Waves",
+      "name": "Abbey Road Vinyl 17.9.43",
+      "latest": "17.9.43",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Waves",
+      "name": "Aphex AX 17.9.43",
+      "latest": "17.9.43",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Waves",
+      "name": "API-2500 17.9.43",
+      "latest": "17.9.43",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Waves",
+      "name": "API-550 17.9.43",
+      "latest": "17.9.43",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Waves",
+      "name": "API-560 17.9.43",
+      "latest": "17.9.43",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Waves",
+      "name": "AR TG Meter Bridge 17.9.43",
+      "latest": "17.9.43",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Waves",
+      "name": "ARPlates 17.9.43",
+      "latest": "17.9.43",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Waves",
+      "name": "Atlas Reverb 17.9.43",
+      "latest": "17.9.43",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Waves",
+      "name": "AudioTrack 17.9.43",
+      "latest": "17.9.43",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Waves",
+      "name": "B360 14.12.90",
+      "latest": "14.12.90",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Waves",
+      "name": "B360 15.5.79",
+      "latest": "15.5.79",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Waves",
+      "name": "B360 16.7.33",
+      "latest": "16.7.33",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Waves",
+      "name": "B360 17.9.43",
+      "latest": "17.9.43",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Waves",
+      "name": "Bass Fingers 17.9.43",
+      "latest": "17.9.43",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Waves",
+      "name": "Bass Rider 17.9.43",
+      "latest": "17.9.43",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Waves",
+      "name": "Bass Slapper 17.9.43",
+      "latest": "17.9.43",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Waves",
+      "name": "BB Tubes 17.9.43",
+      "latest": "17.9.43",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Waves",
+      "name": "Berzerk Distortion 17.9.43",
+      "latest": "17.9.43",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Waves",
+      "name": "Brauer Motion 17.9.43",
+      "latest": "17.9.43",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Waves",
+      "name": "Butch Vig Vocals 17.9.43",
+      "latest": "17.9.43",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Waves",
+      "name": "C1 14.12.90",
+      "latest": "14.12.90",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Waves",
+      "name": "C1 15.5.79",
+      "latest": "15.5.79",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Waves",
+      "name": "C1 16.7.33",
+      "latest": "16.7.33",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Waves",
+      "name": "C1 17.9.43",
+      "latest": "17.9.43",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Waves",
+      "name": "C360 14.12.90",
+      "latest": "14.12.90",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Waves",
+      "name": "C360 15.5.79",
+      "latest": "15.5.79",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Waves",
+      "name": "C360 16.7.33",
+      "latest": "16.7.33",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Waves",
+      "name": "C360 17.9.43",
+      "latest": "17.9.43",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Waves",
+      "name": "C4 14.12.90",
+      "latest": "14.12.90",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Waves",
+      "name": "C4 15.5.79",
+      "latest": "15.5.79",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Waves",
+      "name": "C4 16.7.33",
+      "latest": "16.7.33",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Waves",
+      "name": "C4 17.9.43",
+      "latest": "17.9.43",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Waves",
+      "name": "C6 14.12.90",
+      "latest": "14.12.90",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Waves",
+      "name": "C6 15.5.79",
+      "latest": "15.5.79",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Waves",
+      "name": "C6 16.7.33",
+      "latest": "16.7.33",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Waves",
+      "name": "C6 17.9.43",
+      "latest": "17.9.43",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Waves",
+      "name": "Center 17.9.43",
+      "latest": "17.9.43",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Waves",
+      "name": "CLA Bass 17.9.43",
+      "latest": "17.9.43",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Waves",
+      "name": "CLA Drums 17.9.43",
+      "latest": "17.9.43",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Waves",
+      "name": "CLA EchoSphere 17.9.43",
+      "latest": "17.9.43",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Waves",
+      "name": "CLA Effects 17.9.43",
+      "latest": "17.9.43",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Waves",
+      "name": "CLA Epic 17.9.43",
+      "latest": "17.9.43",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Waves",
+      "name": "CLA Guitars 17.9.43",
+      "latest": "17.9.43",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Waves",
+      "name": "CLA MixDown 17.9.43",
+      "latest": "17.9.43",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Waves",
+      "name": "CLA MixHub 17.9.43",
+      "latest": "17.9.43",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Waves",
+      "name": "CLA Nx 17.9.43",
+      "latest": "17.9.43",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Waves",
+      "name": "CLA Unplugged 17.9.43",
+      "latest": "17.9.43",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Waves",
+      "name": "CLA Vocals 17.9.43",
+      "latest": "17.9.43",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Waves",
+      "name": "CLA-2A 17.9.43",
+      "latest": "17.9.43",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Waves",
+      "name": "CLA-3A 14.12.90",
+      "latest": "14.12.90",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Waves",
+      "name": "CLA-3A 15.5.79",
+      "latest": "15.5.79",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Waves",
+      "name": "CLA-3A 16.7.33",
+      "latest": "16.7.33",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Waves",
+      "name": "CLA-3A 17.9.43",
+      "latest": "17.9.43",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Waves",
+      "name": "CLA-76 14.12.90",
+      "latest": "14.12.90",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Waves",
+      "name": "CLA-76 15.5.79",
+      "latest": "15.5.79",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Waves",
+      "name": "CLA-76 16.7.33",
+      "latest": "16.7.33",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Waves",
+      "name": "CLA-76 17.9.43",
+      "latest": "17.9.43",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Waves",
+      "name": "Clarity Vx 17.9.43",
+      "latest": "17.9.43",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Waves",
+      "name": "Clarity Vx DeReverb 17.9.43",
+      "latest": "17.9.43",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Waves",
+      "name": "Clarity Vx DeReverb Pro 17.9.43",
+      "latest": "17.9.43",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Waves",
+      "name": "Clarity Vx Pro 17.9.43",
+      "latest": "17.9.43",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Waves",
+      "name": "Clarix LB 17.9.43",
+      "latest": "17.9.43",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Waves",
+      "name": "Clavinet 17.9.43",
+      "latest": "17.9.43",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Waves",
+      "name": "CODEX 17.9.43",
+      "latest": "17.9.43",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Waves",
+      "name": "COSMOS 17.9.43",
+      "latest": "17.9.43",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Waves",
+      "name": "CR8 Sampler 14.12.90",
+      "latest": "14.12.90",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Waves",
+      "name": "CR8 Sampler 15.5.139",
+      "latest": "15.5.139",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Waves",
+      "name": "CR8 Sampler 16.7.33",
+      "latest": "16.7.33",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Waves",
+      "name": "CR8 Sampler 17.9.43",
+      "latest": "17.9.43",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Waves",
+      "name": "Curves AQ 17.9.43",
+      "latest": "17.9.43",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Waves",
+      "name": "Curves Equator 17.9.43",
+      "latest": "17.9.43",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Waves",
+      "name": "Curves Resolve 17.9.43",
+      "latest": "17.9.43",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Waves",
+      "name": "dbx-160 17.9.43",
+      "latest": "17.9.43",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Waves",
+      "name": "DeBreath 17.9.43",
+      "latest": "17.9.43",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Waves",
+      "name": "DeEsser 17.9.43",
+      "latest": "17.9.43",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Waves",
+      "name": "Doppler 17.9.43",
+      "latest": "17.9.43",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Waves",
+      "name": "Dorrough 17.9.43",
+      "latest": "17.9.43",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Waves",
+      "name": "Dorrough Surround 5.0 14.12.90",
+      "latest": "14.12.90",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Waves",
+      "name": "Dorrough Surround 5.0 15.5.79",
+      "latest": "15.5.79",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Waves",
+      "name": "Dorrough Surround 5.0 16.7.33",
+      "latest": "16.7.33",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Waves",
+      "name": "Dorrough Surround 5.0 17.9.43",
+      "latest": "17.9.43",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Waves",
+      "name": "Dorrough Surround 5.1 14.12.90",
+      "latest": "14.12.90",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Waves",
+      "name": "Dorrough Surround 5.1 15.5.79",
+      "latest": "15.5.79",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Waves",
+      "name": "Dorrough Surround 5.1 16.7.33",
+      "latest": "16.7.33",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Waves",
+      "name": "Dorrough Surround 5.1 17.9.43",
+      "latest": "17.9.43",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Waves",
+      "name": "Doubler 17.9.43",
+      "latest": "17.9.43",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Waves",
+      "name": "DPR-402 17.9.43",
+      "latest": "17.9.43",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Waves",
+      "name": "DTS Neural Mono2Stereo 14.25.72",
+      "latest": "14.25.72",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Waves",
+      "name": "EddieKramer BA 17.9.43",
+      "latest": "17.9.43",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Waves",
+      "name": "EddieKramer DR 17.9.43",
+      "latest": "17.9.43",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Waves",
+      "name": "EddieKramer FX 17.9.43",
+      "latest": "17.9.43",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Waves",
+      "name": "EddieKramer GT 17.9.43",
+      "latest": "17.9.43",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Waves",
+      "name": "EddieKramer VC 17.9.43",
+      "latest": "17.9.43",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Waves",
+      "name": "Electric Grand 80 14.12.130",
+      "latest": "14.12.130",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Waves",
+      "name": "Electric Grand 80 15.5.79",
+      "latest": "15.5.79",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Waves",
+      "name": "Electric Grand 80 16.7.33",
+      "latest": "16.7.33",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Waves",
+      "name": "Electric Grand 80 17.9.43",
+      "latest": "17.9.43",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Waves",
+      "name": "Electric200 17.9.43",
+      "latest": "17.9.43",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Waves",
+      "name": "Electric88 14.12.130",
+      "latest": "14.12.130",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Waves",
+      "name": "Electric88 15.5.79",
+      "latest": "15.5.79",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Waves",
+      "name": "Electric88 16.7.33",
+      "latest": "16.7.33",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Waves",
+      "name": "Electric88 17.9.43",
+      "latest": "17.9.43",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Waves",
+      "name": "Element2 14.12.90",
+      "latest": "14.12.90",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Waves",
+      "name": "Element2 15.5.79",
+      "latest": "15.5.79",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Waves",
+      "name": "Element2 16.7.33",
+      "latest": "16.7.33",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Waves",
+      "name": "Element2 17.9.43",
+      "latest": "17.9.43",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Waves",
+      "name": "EMO-D5 14.12.90",
+      "latest": "14.12.90",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Waves",
+      "name": "EMO-D5 15.5.139",
+      "latest": "15.5.139",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Waves",
+      "name": "EMO-D5 16.7.33",
+      "latest": "16.7.33",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Waves",
+      "name": "EMO-D5 17.9.43",
+      "latest": "17.9.43",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Waves",
+      "name": "EMO-F2 14.12.90",
+      "latest": "14.12.90",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Waves",
+      "name": "EMO-F2 15.5.79",
+      "latest": "15.5.79",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Waves",
+      "name": "EMO-F2 16.7.33",
+      "latest": "16.7.33",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Waves",
+      "name": "EMO-F2 17.9.43",
+      "latest": "17.9.43",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Waves",
+      "name": "EMO-Q4 14.12.90",
+      "latest": "14.12.90",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Waves",
+      "name": "EMO-Q4 15.5.79",
+      "latest": "15.5.79",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Waves",
+      "name": "EMO-Q4 16.7.33",
+      "latest": "16.7.33",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Waves",
+      "name": "EMO-Q4 17.9.43",
+      "latest": "17.9.43",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Waves",
+      "name": "Enigma 17.9.43",
+      "latest": "17.9.43",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Waves",
+      "name": "F6 14.12.90",
+      "latest": "14.12.90",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Waves",
+      "name": "F6 15.5.79",
+      "latest": "15.5.79",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Waves",
+      "name": "F6 16.7.33",
+      "latest": "16.7.33",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Waves",
+      "name": "F6 17.9.43",
+      "latest": "17.9.43",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Waves",
+      "name": "Feedback Hunter 17.9.43",
+      "latest": "17.9.43",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Waves",
+      "name": "Flow Motion 17.9.43",
+      "latest": "17.9.43",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Waves",
+      "name": "GEQ 17.9.43",
+      "latest": "17.9.43",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Waves",
+      "name": "GrandRhapsody 17.9.43",
+      "latest": "17.9.43",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Waves",
+      "name": "Greg Wells MixCentric 17.9.43",
+      "latest": "17.9.43",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Waves",
+      "name": "Greg Wells PianoCentric 17.9.43",
+      "latest": "17.9.43",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Waves",
+      "name": "Greg Wells ToneCentric 17.9.43",
+      "latest": "17.9.43",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Waves",
+      "name": "Greg Wells VoiceCentric 17.9.43",
+      "latest": "17.9.43",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Waves",
+      "name": "GTRAmp 17.9.43",
+      "latest": "17.9.43",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Waves",
+      "name": "GTRSoloToolRack 17.9.43",
+      "latest": "17.9.43",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Waves",
+      "name": "GTRStomp 17.9.43",
+      "latest": "17.9.43",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Waves",
+      "name": "GTRToolRack 17.9.43",
+      "latest": "17.9.43",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Waves",
+      "name": "GTRTuner 17.9.43",
+      "latest": "17.9.43",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Waves",
+      "name": "H-Comp 17.9.43",
+      "latest": "17.9.43",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Waves",
+      "name": "H-Delay 17.9.43",
+      "latest": "17.9.43",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Waves",
+      "name": "H-EQ 17.9.43",
+      "latest": "17.9.43",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Waves",
+      "name": "H-Reverb 17.9.43",
+      "latest": "17.9.43",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Wavesfactory",
+      "name": "Cassette",
+      "latest": "1.0.6",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
+      "vendor": "Wavesfactory",
+      "name": "Equalizer",
+      "latest": "1.0.1",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
+    },
+    {
       "vendor": "Xfer Records",
       "name": "Serum 2",
       "aliases": [
@@ -860,6 +4702,14 @@
       "url": "https://www.kvraudio.com/product/serum-2-by-xfer-records",
       "released": null,
       "source": "recherche"
+    },
+    {
+      "vendor": "Xlnaudio",
+      "name": "Addictive Trigger",
+      "latest": "1.3.2",
+      "url": null,
+      "released": "2026-12-23",
+      "source": "nutzer"
     }
   ]
 }
