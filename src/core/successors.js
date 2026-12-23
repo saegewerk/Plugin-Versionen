@@ -34,20 +34,22 @@ function parseReport(body) {
   return valid(p) ? p : null;
 }
 
-// Geprüfte Meldungen übernehmen. done: Nummern aller Issues, die jetzt in der Liste stehen
-function mergeReports(list, issues, now = new Date()) {
+// Paare ohne Doppelte in die Liste aufnehmen
+function mergePairs(list, add, now = new Date()) {
   const pairs = ((list && list.pairs) || []).slice();
-  const known = pairSet(pairs);
-  const done = []; let changed = false;
-  for (const i of issues || []) {
-    const p = parseReport(i.body);
-    if (!p) continue;
-    done.push(i.number);
+  const known = pairSet(pairs); let changed = false;
+  for (const p of add) {
     const k = pairKey(p.vendor, p.a, p.b);
     if (known.has(k)) continue;
     known.add(k); pairs.push(p); changed = true;
   }
-  return { list: { format: 1, updated: changed ? now.toISOString().slice(0, 10) : (list && list.updated) || null, pairs }, done, changed };
+  return { list: { format: 1, updated: changed ? now.toISOString().slice(0, 10) : (list && list.updated) || null, pairs }, changed };
 }
 
-module.exports = { pairKey, pairSet, valid, urlFor, reportUrl, parseReport, mergeReports };
+// Geprüfte Meldungen übernehmen. done: Nummern aller Issues, die jetzt in der Liste stehen
+function mergeReports(list, issues, now = new Date()) {
+  const reports = (issues || []).map((i) => ({ number: i.number, pair: parseReport(i.body) })).filter((r) => r.pair);
+  return { ...mergePairs(list, reports.map((r) => r.pair), now), done: reports.map((r) => r.number) };
+}
+
+module.exports = { pairKey, pairSet, valid, urlFor, reportUrl, parseReport, mergePairs, mergeReports };

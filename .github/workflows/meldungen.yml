@@ -1,0 +1,26 @@
+name: Meldungen per E-Mail beantworten
+# Neue Meldung „Kein Nachfolger“ aus Plugwerk: Der Bot erwähnt den Besitzer, GitHub schickt ihm eine E-Mail.
+# Er antwortet auf die Mail mit „Ja“ (eintragen) oder „Nein“ (schließen). Kommentare anderer zählen nicht.
+on:
+  issues:
+    types: [opened]
+  issue_comment:
+    types: [created]
+permissions:
+  contents: write
+  issues: write
+concurrency:
+  group: meldung-${{ github.event.issue.number }}
+jobs:
+  antwort:
+    if: >-
+      !github.event.issue.pull_request && contains(github.event.issue.body, 'Kein Nachfolger:') &&
+      (github.event_name == 'issues' || github.event.comment.user.login == github.repository_owner)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: main }
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: node tools/answer-report.js
+        env: { GH_TOKEN: '${{ github.token }}' }

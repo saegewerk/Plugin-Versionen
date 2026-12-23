@@ -64,6 +64,7 @@ jobs:
           git config user.name "versions-bot"
           git config user.email "versions-bot@users.noreply.github.com"
           git commit -am "Versions-Datenbank aktualisiert"
+          git pull --rebase origin main  # eine per E-Mail bestätigte Meldung kann dazwischengekommen sein
           git push
       - name: Übernommene Meldungen schließen
         env: { GH_TOKEN: '${{ github.token }}' }

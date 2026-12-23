@@ -17,7 +17,9 @@ Nach Prüfung das Label `bestätigt` setzen: Der nächste Lauf übernimmt die Ve
 ## Falschen Nachfolger melden
 
 In Plugwerk neben der Warnung „Vielleicht abgelöst“ auf „Kein Nachfolger“ klicken und die Meldung abschicken.
-Nach Prüfung das Label `bestätigt` setzen: Der nächste Lauf trägt das Paar in `not-successors.json` ein und schließt das Issue.
+Der Bot erwähnt dann den Repo-Besitzer im Issue, und GitHub schickt ihm eine E-Mail. Antwort auf die Mail mit nur einem Wort in der ersten Zeile:
+`Ja` trägt das Paar sofort in `not-successors.json` ein, `Nein` schließt die Meldung. Kommentare anderer Konten zählen nicht (`.github/workflows/meldungen.yml`).
+Alternativ das Label `bestätigt` setzen: Dann übernimmt der nächste nächtliche Lauf die Meldung.
 Plugwerk liest die Liste bei der Update-Prüfung und zeigt die beiden Plugins dann bei niemandem mehr als Nachfolger an.
 
 ## Quelle ergänzen
