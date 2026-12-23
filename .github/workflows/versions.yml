@@ -4,6 +4,7 @@ name: Versions-Datenbank
 # und montags alle Download-Seiten aus downloads.json (tote Links sammelt ein Issue mit Label "links").
 # Gemeldete Versionen: Issues mit Label "version-meldung"; nach Prüfung Label "bestätigt" setzen,
 # dann übernimmt der nächste Lauf sie und schließt das Issue.
+# Falsche Nachfolger („Kein Nachfolger“ in Plugwerk): ebenso mit Label "bestätigt"; landen in not-successors.json.
 on:
   schedule:
     - cron: '17 3 * * *'
@@ -23,6 +24,7 @@ jobs:
         env: { GH_TOKEN: '${{ github.token }}' }
         run: |
           gh label create version-meldung --color 7c5cff --description "Neue Version aus Saege Plugwerk gemeldet" --force
+          gh label create kein-nachfolger --color 1d76db --description "Zwei eigenständige Plugins, kein Nachfolger" --force
           gh label create "bestätigt" --color 2ea043 --description "Geprüft, wird beim nächsten Lauf übernommen" --force
       - name: Bestätigte Meldungen holen
         env: { GH_TOKEN: '${{ github.token }}' }
@@ -32,6 +34,13 @@ jobs:
         continue-on-error: true
         run: curl -fsS --max-time 30 https://subwerk-audio.com/wp-json/subwerk/v1/plugin-meldungen/liste -o /tmp/contrib.json || rm -f /tmp/contrib.json
       - run: node tools/crawl-versions.js sources.json versions.json /tmp/reports.json /tmp/contrib.json
+      - name: Meldungen „Kein Nachfolger“ übernehmen
+        # Nur nach Label "bestätigt": Label kein-nachfolger fehlt, wenn Fremde das Issue anlegen, daher zählt der Text
+        continue-on-error: true
+        env: { GH_TOKEN: '${{ github.token }}' }
+        run: |
+          gh issue list --label "bestätigt" --state open --json number,body --limit 200 > /tmp/not-successors-issues.json
+          node tools/merge-not-successors.js not-successors.json /tmp/not-successors-issues.json /tmp/not-successors-done.txt
       - name: Produktbilder holen
         # Vorschaubild (og:image) jeder Produktseite aus images.json; nur der Link kommt in versions.json
         continue-on-error: true
@@ -61,4 +70,7 @@ jobs:
         run: |
           for n in $(node -e "console.log((require('fs').existsSync('/tmp/applied.json')?require('/tmp/applied.json'):[]).join(' '))"); do
             gh issue close "$n" --comment "Danke! Die Version ist jetzt in der Datenbank."
+          done
+          for n in $(cat /tmp/not-successors-done.txt 2>/dev/null); do
+            gh issue close "$n" --comment "Danke! Plugwerk zeigt diese beiden Plugins nicht mehr als Nachfolger an."
           done

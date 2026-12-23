@@ -14,6 +14,12 @@ Fällt eine Seite aus, bleibt der alte Wert. Liefert ein Muster plötzlich eine 
 In Saege Plugwerk auf „Neue Version melden“ klicken. Es öffnet sich ein vorausgefülltes Issue mit dem Label `version-meldung`.
 Nach Prüfung das Label `bestätigt` setzen: Der nächste Lauf übernimmt die Version und schließt das Issue.
 
+## Falschen Nachfolger melden
+
+In Plugwerk neben der Warnung „Vielleicht abgelöst“ auf „Kein Nachfolger“ klicken und die Meldung abschicken.
+Nach Prüfung das Label `bestätigt` setzen: Der nächste Lauf trägt das Paar in `not-successors.json` ein und schließt das Issue.
+Plugwerk liest die Liste bei der Update-Prüfung und zeigt die beiden Plugins dann bei niemandem mehr als Nachfolger an.
+
 ## Quelle ergänzen
 
 ```json
