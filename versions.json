@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "generated": "2026-12-23T10:11:27.251Z",
+  "generated": "2026-12-24T10:28:34.973Z",
   "plugins": [
     {
       "vendor": "Acustica Audio",
@@ -3013,9 +3013,9 @@
       "aliases": [
         "Channel Strip"
       ],
-      "latest": "1.0.10",
+      "latest": "1.0.12",
       "url": "https://subwerk-audio.com/downloads/",
-      "released": "2026-12-22",
+      "released": "2026-12-24",
       "source": "json"
     },
     {
@@ -3024,9 +3024,9 @@
       "aliases": [
         "Channel Strip Free"
       ],
-      "latest": "1.0.10",
+      "latest": "1.0.12",
       "url": "https://subwerk-audio.com/downloads/",
-      "released": "2026-12-22",
+      "released": "2026-12-24",
       "source": "json"
     },
     {
