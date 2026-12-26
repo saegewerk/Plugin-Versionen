@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "generated": "2026-12-25T10:40:22.810Z",
+  "generated": "2026-12-26T10:07:18.333Z",
   "plugins": [
     {
       "vendor": "Acustica Audio",
@@ -1754,7 +1754,7 @@
       "url": "https://www.kvraudio.com/product/arcade-by-output",
       "released": null,
       "source": "recherche",
-      "image": "https://storyblok-assets.output.com/1200x675/a3f7167573/seo_arcade_1200x675.jpg",
+      "image": "https://storyblok-assets.output.com/1200x675/e4f02d48fa/seo_arcade_1200x675.jpg",
       "page": "https://output.com/products/arcade"
     },
     {
@@ -2808,7 +2808,7 @@
       "url": "https://www.kvraudio.com/product/tape-by-softube",
       "released": null,
       "source": "recherche",
-      "image": "https://cdn.softube.com/storage/84A65C0D4CD88EE9EE3D88A8A17367D66234AF47E18A2B18E91A5B80089ADA01/1a397c0394f04c1a9b01a271bbcaa260/jpg/media/a545cb9993064d0ca2b7db0dc75f880b/bf-26-tape-thumbnail-1200x1200.jpg",
+      "image": "https://cdn.softube.com/storage/7633AB65B0D8B135DCC76D25766A66ED782D5EFE4CFD2DFA5704B12657FC9795/e6c400be9f094dc49cc507d2c55e1b8f/jpg/media/d9e8e19672ba4d9dbf4c756ef24dbbb1/tape-product-thumbnail-dark-1200x1200.jpg",
       "page": "https://www.softube.com/plug-ins/tape"
     },
     {
@@ -2905,7 +2905,7 @@
       "url": "https://www.kvraudio.com/product/labs-by-spitfire-audio",
       "released": null,
       "source": "recherche",
-      "image": "https://res.cloudinary.com/splice/image/upload/f_auto,q_auto/v1/app-assets/general/og-image",
+      "image": "https://cdn.sanity.io/images/680fbpxz/production/b9e3826106dd9cbdda42f6f5ac0567767f2c3b35-1200x628.jpg?w=1200&q=80&fit=max&auto=format",
       "page": "https://labs.spitfireaudio.com/"
     },
     {
@@ -3013,9 +3013,9 @@
       "aliases": [
         "Channel Strip"
       ],
-      "latest": "1.1.1",
+      "latest": "1.1.3",
       "url": "https://subwerk-audio.com/downloads/",
-      "released": "2026-12-25",
+      "released": "2026-12-26",
       "source": "json"
     },
     {
@@ -3024,9 +3024,9 @@
       "aliases": [
         "Channel Strip Free"
       ],
-      "latest": "1.0.12",
+      "latest": "1.1.3",
       "url": "https://subwerk-audio.com/downloads/",
-      "released": "2026-12-24",
+      "released": "2026-12-26",
       "source": "json"
     },
     {
@@ -3203,9 +3203,7 @@
       "latest": "1.3.4",
       "url": "https://surge-synthesizer.github.io/",
       "released": null,
-      "source": "github",
-      "image": "https://surge-synthesizer.github.io/images/og_image.png",
-      "page": "https://surge-synthesizer.github.io/"
+      "source": "github"
     },
     {
       "vendor": "TAL Software",
@@ -3399,7 +3397,7 @@
       "url": "https://valhalladsp.com/shop/reverb/valhalla-plate/",
       "released": null,
       "source": "html",
-      "image": "https://val-media-offload.s3.amazonaws.com/wp-content/uploads/2020/06/08074549/plate_1300x540.jpg",
+      "image": "https://valhalladsp.com/wp-content/uploads/2020/06/plate_1300x540.jpg",
       "page": "https://valhalladsp.com/shop/reverb/valhalla-plate/"
     },
     {
@@ -3409,7 +3407,7 @@
       "url": "https://valhalladsp.com/shop/reverb/valhalla-room/",
       "released": null,
       "source": "html",
-      "image": "https://val-media-offload.s3.amazonaws.com/wp-content/uploads/2020/06/08074600/room_1300x540.jpg",
+      "image": "https://valhalladsp.com/wp-content/uploads/2020/06/room_1300x540.jpg",
       "page": "https://valhalladsp.com/shop/reverb/valhalla-room/"
     },
     {
@@ -3419,7 +3417,7 @@
       "url": "https://valhalladsp.com/shop/reverb/valhalla-shimmer/",
       "released": null,
       "source": "html",
-      "image": "https://val-media-offload.s3.amazonaws.com/wp-content/uploads/2020/06/08074541/shimmer_21300x540.jpg",
+      "image": "https://valhalladsp.com/wp-content/uploads/2020/06/shimmer_21300x540.jpg",
       "page": "https://valhalladsp.com/shop/reverb/valhalla-shimmer/"
     },
     {
@@ -3439,7 +3437,7 @@
       "url": "https://valhalladsp.com/shop/reverb/valhalla-vintage-verb/",
       "released": null,
       "source": "recherche",
-      "image": "https://val-media-offload.s3.amazonaws.com/wp-content/uploads/2020/06/08074610/vintage-verb_1300x540.jpg",
+      "image": "https://valhalladsp.com/wp-content/uploads/2020/06/vintage-verb_1300x540.jpg",
       "page": "https://valhalladsp.com/shop/reverb/valhalla-vintage-verb/"
     },
     {
