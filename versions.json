@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "generated": "2026-12-28T11:39:02.666Z",
+  "generated": "2026-12-29T11:06:43.234Z",
   "plugins": [
     {
       "vendor": "Acustica Audio",
@@ -2967,9 +2967,9 @@
     {
       "vendor": "Subwerk Audio",
       "name": "Plugwerk",
-      "latest": "1.2.1",
+      "latest": "1.2.2",
       "url": "https://subwerk-audio.com/downloads/",
-      "released": "2026-12-12",
+      "released": "2026-12-29",
       "source": "json"
     },
     {
@@ -2978,9 +2978,9 @@
       "aliases": [
         "Audio Preview"
       ],
-      "latest": "1.1.1",
+      "latest": "1.1.2",
       "url": "https://subwerk-audio.com/downloads/",
-      "released": "2026-12-15",
+      "released": "2026-12-29",
       "source": "json"
     },
     {
@@ -2990,9 +2990,9 @@
         "Earbreak",
         "SW Earbreak Link"
       ],
-      "latest": "1.5.1",
+      "latest": "1.5.2",
       "url": "https://subwerk-audio.com/downloads/",
-      "released": "2026-12-09",
+      "released": "2026-12-29",
       "source": "json"
     },
     {
@@ -3002,9 +3002,9 @@
         "Plugin Exposer",
         "SW Plugin Exposer"
       ],
-      "latest": "1.2.0",
+      "latest": "1.2.1",
       "url": "https://subwerk-audio.com/downloads/",
-      "released": "2026-12-18",
+      "released": "2026-12-29",
       "source": "json"
     },
     {
@@ -3013,9 +3013,9 @@
       "aliases": [
         "Channel Strip"
       ],
-      "latest": "1.1.4",
+      "latest": "1.1.7",
       "url": "https://subwerk-audio.com/downloads/",
-      "released": "2026-12-28",
+      "released": "2026-12-29",
       "source": "json"
     },
     {
@@ -3024,9 +3024,9 @@
       "aliases": [
         "Channel Strip Free"
       ],
-      "latest": "1.1.4",
+      "latest": "1.1.7",
       "url": "https://subwerk-audio.com/downloads/",
-      "released": "2026-12-28",
+      "released": "2026-12-29",
       "source": "json"
     },
     {
@@ -3035,9 +3035,9 @@
       "aliases": [
         "DAW Timer"
       ],
-      "latest": "1.3.0",
+      "latest": "1.3.1",
       "url": "https://subwerk-audio.com/downloads/",
-      "released": "2026-12-09",
+      "released": "2026-12-29",
       "source": "json"
     },
     {
@@ -3046,9 +3046,9 @@
       "aliases": [
         "DAW Timer Free"
       ],
-      "latest": "1.3.0",
+      "latest": "1.3.1",
       "url": "https://subwerk-audio.com/downloads/",
-      "released": "2026-12-09",
+      "released": "2026-12-29",
       "source": "json"
     },
     {
@@ -3057,9 +3057,9 @@
       "aliases": [
         "DrumReaper"
       ],
-      "latest": "1.1.2",
+      "latest": "1.1.4",
       "url": "https://subwerk-audio.com/downloads/",
-      "released": "2026-12-15",
+      "released": "2026-12-29",
       "source": "json"
     },
     {
@@ -3068,9 +3068,9 @@
       "aliases": [
         "Gainstage Mate"
       ],
-      "latest": "1.0.4",
+      "latest": "1.0.5",
       "url": "https://subwerk-audio.com/downloads/",
-      "released": "2026-12-10",
+      "released": "2026-12-29",
       "source": "json"
     },
     {
@@ -3079,9 +3079,9 @@
       "aliases": [
         "LUFS Matchmaker"
       ],
-      "latest": "1.0.7",
+      "latest": "1.0.8",
       "url": "https://subwerk-audio.com/downloads/",
-      "released": "2026-12-15",
+      "released": "2026-12-29",
       "source": "json"
     },
     {
@@ -3090,9 +3090,9 @@
       "aliases": [
         "LUFS Widget"
       ],
-      "latest": "1.1.1",
+      "latest": "1.1.2",
       "url": "https://subwerk-audio.com/downloads/",
-      "released": "2026-12-09",
+      "released": "2026-12-29",
       "source": "json"
     },
     {
@@ -3102,9 +3102,9 @@
         "SW Mid-Side Matrix",
         "Mid-Side Matrix"
       ],
-      "latest": "0.5.0",
+      "latest": "0.5.1",
       "url": "https://subwerk-audio.com/downloads/",
-      "released": "2026-12-10",
+      "released": "2026-12-29",
       "source": "json"
     },
     {
@@ -3113,9 +3113,9 @@
       "aliases": [
         "Mix Compare"
       ],
-      "latest": "1.1.7",
+      "latest": "1.1.8",
       "url": "https://subwerk-audio.com/downloads/",
-      "released": "2026-12-23",
+      "released": "2026-12-29",
       "source": "json"
     },
     {
@@ -3124,9 +3124,9 @@
       "aliases": [
         "Phase Align"
       ],
-      "latest": "1.0.4",
+      "latest": "1.0.5",
       "url": "https://subwerk-audio.com/downloads/",
-      "released": "2026-12-12",
+      "released": "2026-12-29",
       "source": "json"
     },
     {
@@ -3135,9 +3135,9 @@
       "aliases": [
         "Sample Delay"
       ],
-      "latest": "1.1.0",
+      "latest": "1.1.1",
       "url": "https://subwerk-audio.com/downloads/",
-      "released": "2026-12-09",
+      "released": "2026-12-29",
       "source": "json"
     },
     {
@@ -3147,9 +3147,9 @@
         "Session Notes",
         "Subwerk Session Notes"
       ],
-      "latest": "1.0.6",
+      "latest": "1.0.7",
       "url": "https://subwerk-audio.com/downloads/",
-      "released": "2026-12-23",
+      "released": "2026-12-29",
       "source": "json"
     },
     {
@@ -3158,9 +3158,9 @@
       "aliases": [
         "Shootout"
       ],
-      "latest": "1.2.1",
+      "latest": "1.2.2",
       "url": "https://subwerk-audio.com/downloads/",
-      "released": "2026-12-09",
+      "released": "2026-12-29",
       "source": "json"
     },
     {
@@ -3192,9 +3192,9 @@
       "aliases": [
         "Stereo Debunker"
       ],
-      "latest": "1.5.1",
+      "latest": "1.5.3",
       "url": "https://subwerk-audio.com/downloads/",
-      "released": "2026-12-09",
+      "released": "2026-12-29",
       "source": "json"
     },
     {
