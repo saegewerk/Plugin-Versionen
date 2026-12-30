@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "generated": "2026-12-29T11:06:43.234Z",
+  "generated": "2026-12-30T10:50:18.719Z",
   "plugins": [
     {
       "vendor": "Acustica Audio",
@@ -3013,9 +3013,9 @@
       "aliases": [
         "Channel Strip"
       ],
-      "latest": "1.1.7",
+      "latest": "1.1.8",
       "url": "https://subwerk-audio.com/downloads/",
-      "released": "2026-12-29",
+      "released": "2026-12-30",
       "source": "json"
     },
     {
@@ -3024,9 +3024,9 @@
       "aliases": [
         "Channel Strip Free"
       ],
-      "latest": "1.1.7",
+      "latest": "1.1.8",
       "url": "https://subwerk-audio.com/downloads/",
-      "released": "2026-12-29",
+      "released": "2026-12-30",
       "source": "json"
     },
     {
@@ -3079,9 +3079,9 @@
       "aliases": [
         "LUFS Matchmaker"
       ],
-      "latest": "1.0.8",
+      "latest": "1.0.9",
       "url": "https://subwerk-audio.com/downloads/",
-      "released": "2026-12-29",
+      "released": "2026-12-30",
       "source": "json"
     },
     {
@@ -3208,9 +3208,9 @@
     {
       "vendor": "TAL Software",
       "name": "TAL-Sampler",
-      "latest": "4.9.5",
+      "latest": "5.0.2",
       "url": "https://tal-software.com/products/tal-sampler",
-      "released": "2026-10-13",
+      "released": "2026-12-30",
       "source": "html",
       "image": "https://tal-software.com/images/products/tal-sampler-02.jpg",
       "page": "https://tal-software.com/products/tal-sampler"
