@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "generated": "2026-12-30T10:50:18.719Z",
+  "generated": "2026-12-31T11:03:49.951Z",
   "plugins": [
     {
       "vendor": "Acustica Audio",
@@ -3208,9 +3208,9 @@
     {
       "vendor": "TAL Software",
       "name": "TAL-Sampler",
-      "latest": "5.0.2",
+      "latest": "5.0.3",
       "url": "https://tal-software.com/products/tal-sampler",
-      "released": "2026-12-30",
+      "released": "2026-12-31",
       "source": "html",
       "image": "https://tal-software.com/images/products/tal-sampler-02.jpg",
       "page": "https://tal-software.com/products/tal-sampler"
