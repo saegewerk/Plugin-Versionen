@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "generated": "2027-01-01T11:12:09.768Z",
+  "generated": "2027-01-02T10:28:43.699Z",
   "plugins": [
     {
       "vendor": "Acustica Audio",
@@ -2978,9 +2978,9 @@
       "aliases": [
         "Audio Preview"
       ],
-      "latest": "1.1.2",
+      "latest": "1.1.3",
       "url": "https://subwerk-audio.com/downloads/",
-      "released": "2026-12-29",
+      "released": "2027-01-02",
       "source": "json"
     },
     {
